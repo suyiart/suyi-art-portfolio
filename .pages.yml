@@ -1,0 +1,153 @@
+# Pages CMS Configuration
+# Edit your paintings, bio, and website look visually at https://app.pagescms.org
+
+media:
+  input: images
+  output: /images
+  categories: [image]
+  rename: safe
+
+content:
+  - name: paintings
+    label: Paintings
+    type: file
+    path: paintings.json
+    fields:
+      - name: paintings
+        label: My Paintings
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Painting Title
+            type: string
+            required: true
+          - name: image
+            label: Painting Photo
+            type: image
+            description: Upload a photo directly from your iPad Photo Library or computer.
+          - name: categories
+            label: Categories (pick one or more)
+            type: select
+            required: true
+            options:
+              multiple: true
+              values:
+                - Marina Series
+                - Sunflowers Series
+                - Still Life
+                - Figurative
+                - Spring
+                - Summer
+                - Fall
+                - Winter
+          - name: dimensions
+            label: Size (in inches)
+            type: string
+            description: 'Example: 18 × 24"'
+          - name: medium
+            label: Medium
+            type: string
+            default: Oil on canvas
+          - name: year
+            label: Year
+            type: number
+            default: 2026
+          - name: status
+            label: Status
+            type: select
+            default: Available
+            options:
+              values:
+                - Available
+                - Sold
+                - Private Collection
+          - name: price
+            label: Price (optional)
+            type: string
+            description: Optional — leave blank to hide price and invite inquiries instead.
+          - name: featured
+            label: Feature as Big Homepage Hero Painting?
+            type: boolean
+            default: false
+          - name: notes
+            label: Story or Notes (optional)
+            type: text
+
+  - name: site
+    label: Site Settings, Design & Bio
+    type: file
+    path: site.json
+    fields:
+      - name: artistName
+        label: Display Name (Header & Title)
+        type: string
+        required: true
+        description: Change anytime (for example, Suyi Hawkins, Suyi, or Suyi Fine Art).
+      - name: tagline
+        label: Homepage Tagline
+        type: text
+      - name: theme
+        label: Background & Colour Theme
+        type: select
+        default: Warm Cream
+        description: Pick your gallery wall colour and tap Save to change your live website look.
+        options:
+          values:
+            - Warm Cream
+            - Pure Gallery White
+            - Soft Stone
+            - Warm Sage Tint
+            - Dark Museum Charcoal
+      - name: galleryColumns
+        label: Paintings Per Row (Desktop & iPad)
+        type: select
+        default: 3 Columns (Balanced)
+        options:
+          values:
+            - 2 Columns (Large Paintings)
+            - 3 Columns (Balanced)
+            - 4 Columns (Compact)
+      - name: defaultView
+        label: Default Collections View
+        type: select
+        default: Collections (4 + 4)
+        options:
+          values:
+            - Collections (4 + 4)
+            - All Paintings (Filterable)
+      - name: fontStyle
+        label: Font Style
+        type: select
+        default: Classic Gallery (Serif + Sans)
+        options:
+          values:
+            - Classic Gallery (Serif + Sans)
+            - Modern Minimal (Clean Sans)
+            - Editorial Fine Art (All Serif)
+      - name: location
+        label: Location
+        type: string
+      - name: email
+        label: Contact Email
+        type: string
+      - name: formspreeEndpoint
+        label: Formspree URL (optional)
+        type: string
+        description: Optional free formspree.io link so messages send directly from the page.
+      - name: instagramUrl
+        label: Instagram Link
+        type: string
+      - name: facebookUrl
+        label: Facebook Link
+        type: string
+      - name: artistPhoto
+        label: Studio or Plein Air Photo
+        type: image
+      - name: artistStatementTitle
+        label: About Section Heading
+        type: string
+      - name: artistBio
+        label: Artist Statement & Bio
+        type: text
+        description: Separate paragraphs with a blank line.

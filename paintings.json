@@ -1,0 +1,135 @@
+{
+  "paintings": [
+    {
+      "title": "Floating Houses",
+      "image": "",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "18 × 24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "",
+      "featured": true,
+      "notes": "Painted from memory of Fisherman's Wharf in Victoria, British Columbia — exploring bright harbour colours dancing over deep water reflections."
+    },
+    {
+      "title": "Springtime: Second Movement",
+      "image": "",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "18 × 24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "",
+      "featured": false,
+      "notes": "Reworked over multiple studio sessions from an outdoor saucer magnolia study, focusing on lively rhythm and crisp spring light."
+    },
+    {
+      "title": "Credit River Fall",
+      "image": "",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "18 × 24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "",
+      "featured": false,
+      "notes": "Rich autumn colour and impasto brushwork painted along the banks of the Credit River."
+    },
+    {
+      "title": "Red Boat at the Marina",
+      "image": "",
+      "categories": [
+        "Marina Series",
+        "Fall"
+      ],
+      "dimensions": "16 × 12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "",
+      "featured": false,
+      "notes": "Painted en plein air over multiple marina visits to capture the bold vermilion hull against cool autumn water."
+    },
+    {
+      "title": "Port Credit",
+      "image": "",
+      "categories": [
+        "Marina Series",
+        "Spring"
+      ],
+      "dimensions": "16 × 20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Sold",
+      "price": "",
+      "featured": false,
+      "notes": "Plein air oil study of the Port Credit harbour and lighthouse."
+    },
+    {
+      "title": "Late Summer Sunflowers",
+      "image": "",
+      "categories": [
+        "Sunflowers Series",
+        "Summer"
+      ],
+      "dimensions": "16 × 20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "",
+      "featured": false,
+      "notes": "Expressive plein air sunflower study celebrating thick golden impasto strokes."
+    },
+    {
+      "title": "Studio Still Life",
+      "image": "",
+      "categories": [
+        "Still Life",
+        "Fall"
+      ],
+      "dimensions": "16 × 20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "",
+      "featured": false,
+      "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
+    },
+    {
+      "title": "Portrait Study I",
+      "image": "",
+      "categories": [
+        "Figurative"
+      ],
+      "dimensions": "16 × 20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "",
+      "featured": false,
+      "notes": "Alla prima portrait exploring warm and cool shadow planes with confident brushwork."
+    },
+    {
+      "title": "Winter Quiet along the Credit",
+      "image": "",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "20 × 24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "",
+      "featured": false,
+      "notes": "Cool violet snow shadows and still winter water captured with crisp palette-knife and brush edges."
+    }
+  ]
+}
