@@ -139,6 +139,19 @@
       "year": 2026,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "After the Snowstorm",
+      "image": "/images/hawkins-suyi-credit-river-winter-oil.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "18x24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false,
+      "notes": "Credit River Winter"
     }
   ]
 }
