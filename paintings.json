@@ -101,6 +101,7 @@
       "dimensions": "16 × 12\"",
       "medium": "Oil on canvas",
       "year": 2026,
+      "status": "Available",
       "featured": false,
       "notes": "Alla prima portrait exploring warm and cool shadow planes with confident brushwork."
     },
@@ -116,6 +117,29 @@
       "status": "Sold",
       "featured": false,
       "notes": "Cool violet snow shadows and still winter water captured with crisp palette-knife and brush edges."
+    },
+    {
+      "title": "Wilted Flower Bouquet",
+      "image": "/images/wilted-flower-bouquet.jpg",
+      "categories": [
+        "Still Life"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": true
+    },
+    {
+      "title": "Early Spring",
+      "image": "/images/suyi-early-spring-2026.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
