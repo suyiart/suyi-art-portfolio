@@ -2,36 +2,33 @@
   "paintings": [
     {
       "title": "Floating Houses",
-      "image": "",
+      "image": "/images/hawkins-suyi-floating-houses-oil.jpg",
       "categories": [
-        "Marina Series",
         "Summer"
       ],
       "dimensions": "18 × 24\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "",
       "featured": true,
       "notes": "Painted from memory of Fisherman's Wharf in Victoria, British Columbia — exploring bright harbour colours dancing over deep water reflections."
     },
     {
-      "title": "Springtime: Second Movement",
-      "image": "",
+      "title": "Horseshoe Valley",
+      "image": "/images/horseshoe-valley.jpg",
       "categories": [
-        "Spring"
+        "Winter"
       ],
       "dimensions": "18 × 24\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "",
-      "featured": false,
-      "notes": "Reworked over multiple studio sessions from an outdoor saucer magnolia study, focusing on lively rhythm and crisp spring light."
+      "featured": true,
+      "notes": "Inspired by a cross-country skiing trip in northern Ontario in January 2026. "
     },
     {
       "title": "Credit River Fall",
-      "image": "",
+      "image": "/images/hawkins-suyi-creditriverfall2025-oil.jpg",
       "categories": [
         "Fall"
       ],
@@ -39,43 +36,38 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "",
       "featured": false,
       "notes": "Rich autumn colour and impasto brushwork painted along the banks of the Credit River."
     },
     {
-      "title": "Red Boat at the Marina",
-      "image": "",
+      "title": "Cherry Blossoms at Centennial Park",
+      "image": "/images/cherry-blossom-2025.jpg",
       "categories": [
         "Marina Series",
         "Fall"
       ],
       "dimensions": "16 × 12\"",
       "medium": "Oil on canvas",
-      "year": 2026,
+      "year": 2023,
       "status": "Available",
-      "price": "",
-      "featured": false,
-      "notes": "Painted en plein air over multiple marina visits to capture the bold vermilion hull against cool autumn water."
+      "featured": true,
+      "notes": "Painted en plein air at Centennial Park in Mississauga May 2025"
     },
     {
-      "title": "Port Credit",
-      "image": "",
+      "title": "By the Marina",
+      "image": "/images/by-the-marina-2025.jpg",
       "categories": [
-        "Marina Series",
-        "Spring"
+        "Marina Series"
       ],
       "dimensions": "16 × 20\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Sold",
-      "price": "",
-      "featured": false,
-      "notes": "Plein air oil study of the Port Credit harbour and lighthouse."
+      "featured": true
     },
     {
-      "title": "Late Summer Sunflowers",
-      "image": "",
+      "title": "The Last of the Sunflowers",
+      "image": "/images/the-last-of-the-sunflowers.jpg",
       "categories": [
         "Sunflowers Series",
         "Summer"
@@ -84,50 +76,44 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "",
       "featured": false,
-      "notes": "Expressive plein air sunflower study celebrating thick golden impasto strokes."
+      "notes": "Plein air painting Fall 2025 at Riverwood Garden. "
     },
     {
-      "title": "Studio Still Life",
-      "image": "",
+      "title": "Studio Still Life-1",
+      "image": "/images/birthbouquet-2025.jpg",
       "categories": [
-        "Still Life",
-        "Fall"
+        "Still Life"
       ],
-      "dimensions": "16 × 20\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
+      "dimensions": "16 × 12\"",
+      "medium": "Oil on panel",
+      "year": 2023,
       "status": "Available",
-      "price": "",
       "featured": false,
       "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
     },
     {
       "title": "Portrait Study I",
-      "image": "",
+      "image": "/images/new-year-portrait-of-laura.jpg",
       "categories": [
         "Figurative"
       ],
-      "dimensions": "16 × 20\"",
+      "dimensions": "16 × 12\"",
       "medium": "Oil on canvas",
       "year": 2026,
-      "status": "Available",
-      "price": "",
       "featured": false,
       "notes": "Alla prima portrait exploring warm and cool shadow planes with confident brushwork."
     },
     {
-      "title": "Winter Quiet along the Credit",
-      "image": "",
+      "title": "Credit River Early Spring",
+      "image": "/images/credit-rivers-early-spring.jpg",
       "categories": [
-        "Winter"
+        "Spring"
       ],
-      "dimensions": "20 × 24\"",
+      "dimensions": "16x20\"",
       "medium": "Oil on canvas",
       "year": 2026,
-      "status": "Available",
-      "price": "",
+      "status": "Sold",
       "featured": false,
       "notes": "Cool violet snow shadows and still winter water captured with crisp palette-knife and brush edges."
     }
