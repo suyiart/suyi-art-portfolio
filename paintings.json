@@ -152,6 +152,18 @@
       "status": "Available",
       "featured": false,
       "notes": "Credit River Winter"
+    },
+    {
+      "title": "Autumn Still Life 24-1",
+      "image": "/images/autum-still-life.jpg",
+      "categories": [
+        "Still Life"
+      ],
+      "dimensions": "16x12",
+      "medium": "Oil on panel",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
