@@ -164,6 +164,18 @@
       "year": 2026,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Autumn Still Life 24-2",
+      "image": "/images/autum-still-life-2.jpg",
+      "categories": [
+        "Still Life"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
