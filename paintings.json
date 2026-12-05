@@ -532,6 +532,19 @@
       "status": "Available",
       "price": "$450",
       "featured": false
+    },
+    {
+      "title": "Sunflowers in September",
+      "image": "/images/sunflowers-in-september.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "20x16\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$500",
+      "featured": false
     }
   ]
 }
