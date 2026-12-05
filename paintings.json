@@ -658,6 +658,41 @@
       "status": "Available",
       "price": "$150",
       "featured": false
+    },
+    {
+      "title": "End of March-2",
+      "image": "/images/end-of-march-2025.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
+    },
+    {
+      "title": "Figurative-1",
+      "image": "/images/life-drawing-2.jpg",
+      "categories": [
+        "Figurative"
+      ],
+      "medium": "Pastel on paper",
+      "featured": false
+    },
+    {
+      "title": "Flowers in Garden",
+      "image": "/images/yellow-flowers-2023.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
     }
   ]
 }
