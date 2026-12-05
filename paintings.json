@@ -308,6 +308,48 @@
       "status": "Available",
       "price": "$350",
       "featured": false
+    },
+    {
+      "title": "By the Marina 26-1",
+      "image": "/images/by-the-marina-26-1.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$500",
+      "featured": false
+    },
+    {
+      "title": "By the Marina 26-3",
+      "image": "/images/by-the-marina-26-3.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "9x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$180",
+      "featured": false
+    },
+    {
+      "title": "By the Marina 26-4",
+      "image": "/images/by-the-marina-26-4.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "9x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$180",
+      "featured": false
     }
   ]
 }
