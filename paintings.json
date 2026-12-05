@@ -679,6 +679,8 @@
         "Figurative"
       ],
       "medium": "Pastel on paper",
+      "year": 2026,
+      "status": "Available",
       "featured": false
     },
     {
@@ -692,6 +694,18 @@
       "year": 2023,
       "status": "Available",
       "price": "$250",
+      "featured": false
+    },
+    {
+      "title": "Figurative -2",
+      "image": "/images/life-drawing-2-1.jpg",
+      "categories": [
+        "Figurative"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "pastel on paper",
+      "year": 2026,
+      "status": "Available",
       "featured": false
     }
   ]
