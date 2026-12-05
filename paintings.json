@@ -279,6 +279,34 @@
       "year": 2026,
       "status": "Available",
       "price": "$900",
+      "featured": true
+    },
+    {
+      "title": "Yellow Boat",
+      "image": "/images/yellow-boat.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$450",
+      "featured": false
+    },
+    {
+      "title": "Red Boat",
+      "image": "/images/red-boat.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$350",
       "featured": false
     }
   ]
