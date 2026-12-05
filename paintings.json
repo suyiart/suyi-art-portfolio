@@ -921,6 +921,19 @@
       "status": "Available",
       "price": "$400",
       "featured": false
+    },
+    {
+      "title": "Sunflower Field",
+      "image": "/images/sunflowers-in-the-field.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2022,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
     }
   ]
 }
