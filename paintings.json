@@ -401,6 +401,19 @@
       "year": 2025,
       "status": "Sold",
       "featured": false
+    },
+    {
+      "title": "Fall Sailing",
+      "image": "/images/fall-sailing.jpg",
+      "categories": [
+        "Marina Series",
+        "Fall"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Sold",
+      "featured": false
     }
   ]
 }
