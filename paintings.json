@@ -350,6 +350,20 @@
       "status": "Available",
       "price": "$180",
       "featured": false
+    },
+    {
+      "title": "Yellow and Red",
+      "image": "/images/yellow-and-red.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
     }
   ]
 }
