@@ -707,6 +707,31 @@
       "year": 2026,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Lily Pond",
+      "image": "/images/hidden-lily-pond.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Private Collection",
+      "featured": false
+    },
+    {
+      "title": "Lily Pond Mont-Tremblant",
+      "image": "/images/hawkins-suyi-reflection-oil.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2021,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
     }
   ]
 }
