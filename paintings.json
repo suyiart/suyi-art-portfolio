@@ -389,6 +389,18 @@
       "year": 2024,
       "status": "Sold",
       "featured": false
+    },
+    {
+      "title": "Rattray Marsh",
+      "image": "/images/rattray-marsh-3.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Sold",
+      "featured": false
     }
   ]
 }
