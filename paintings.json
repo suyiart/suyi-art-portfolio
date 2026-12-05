@@ -792,6 +792,18 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Sold",
+      "featured": false
+    },
+    {
+      "title": "River and Rocks",
+      "image": "/images/river-and-rocks.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
       "status": "Sold",
       "featured": false
     }
