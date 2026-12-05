@@ -611,6 +611,19 @@
       "status": "Available",
       "price": "$500",
       "featured": false
+    },
+    {
+      "title": "End of Season",
+      "image": "/images/end-of-season.jpg",
+      "categories": [
+        "Marina Series"
+      ],
+      "dimensions": "20x16\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$500",
+      "featured": false
     }
   ]
 }
