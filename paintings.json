@@ -804,6 +804,18 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Sold",
+      "featured": false
+    },
+    {
+      "title": "Autumn Walk",
+      "image": "/images/319903784-679480536889770-7055713312370575603-n.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
       "status": "Sold",
       "featured": false
     }
