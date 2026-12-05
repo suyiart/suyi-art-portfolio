@@ -10,6 +10,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
+      "price": "CND$600",
       "featured": true,
       "notes": "Painted from memory of Fisherman's Wharf in Victoria, British Columbia — exploring bright harbour colours dancing over deep water reflections."
     },
@@ -23,6 +24,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
+      "price": "CND$600",
       "featured": true,
       "notes": "Inspired by a cross-country skiing trip in northern Ontario in January 2026. "
     },
@@ -36,6 +38,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
+      "price": "CND$600",
       "featured": false,
       "notes": "Rich autumn colour and impasto brushwork painted along the banks of the Credit River."
     },
@@ -43,15 +46,15 @@
       "title": "Cherry Blossoms at Centennial Park",
       "image": "/images/cherry-blossom-2025.jpg",
       "categories": [
-        "Marina Series",
-        "Fall"
+        "Spring"
       ],
       "dimensions": "16 × 12\"",
-      "medium": "Oil on canvas",
-      "year": 2023,
+      "medium": "Oil on panel",
+      "year": 2025,
       "status": "Available",
+      "price": "$450",
       "featured": true,
-      "notes": "Painted en plein air at Centennial Park in Mississauga May 2025"
+      "notes": "Painted en plein air at Centennial Park in Mississauga."
     },
     {
       "title": "By the Marina",
@@ -61,7 +64,7 @@
       ],
       "dimensions": "16 × 20\"",
       "medium": "Oil on canvas",
-      "year": 2026,
+      "year": 2025,
       "status": "Sold",
       "featured": true
     },
@@ -74,8 +77,9 @@
       ],
       "dimensions": "16 × 20\"",
       "medium": "Oil on canvas",
-      "year": 2026,
+      "year": 2023,
       "status": "Available",
+      "price": "$500",
       "featured": false,
       "notes": "Plein air painting Fall 2025 at Riverwood Garden. "
     },
@@ -87,8 +91,9 @@
       ],
       "dimensions": "16 × 12\"",
       "medium": "Oil on panel",
-      "year": 2023,
+      "year": 2020,
       "status": "Available",
+      "price": "$350",
       "featured": false,
       "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
     },
@@ -100,8 +105,6 @@
       ],
       "dimensions": "16 × 12\"",
       "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
       "featured": false,
       "notes": "Alla prima portrait exploring warm and cool shadow planes with confident brushwork."
     },
@@ -127,6 +130,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
+      "price": "$600",
       "featured": true
     },
     {
@@ -135,9 +139,11 @@
       "categories": [
         "Spring"
       ],
+      "dimensions": "18x24\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
+      "price": "$600",
       "featured": false
     },
     {
@@ -150,6 +156,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
+      "price": "$600",
       "featured": false,
       "notes": "Credit River Winter"
     },
@@ -161,8 +168,9 @@
       ],
       "dimensions": "16x12",
       "medium": "Oil on panel",
-      "year": 2026,
+      "year": 2025,
       "status": "Available",
+      "price": "$250",
       "featured": false
     },
     {
@@ -173,8 +181,22 @@
       ],
       "dimensions": "16x12\"",
       "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
+    },
+    {
+      "title": "Crabapple Tree",
+      "image": "/images/a-crabapple-tree.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "12x12\"",
+      "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
+      "price": "$350",
       "featured": false
     }
   ]
