@@ -377,6 +377,18 @@
       "status": "Available",
       "price": "$500",
       "featured": false
+    },
+    {
+      "title": "Port Credit",
+      "image": "/images/port-credit.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Sold",
+      "featured": false
     }
   ]
 }
