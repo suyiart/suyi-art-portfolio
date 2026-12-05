@@ -584,6 +584,20 @@
       "status": "Available",
       "price": "$550",
       "featured": false
+    },
+    {
+      "title": "At the Edge of Departure",
+      "image": "/images/kevin-s-boat.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Sold",
+      "price": "$500",
+      "featured": false
     }
   ]
 }
