@@ -414,6 +414,17 @@
       "year": 2023,
       "status": "Sold",
       "featured": false
+    },
+    {
+      "title": "Winter Willow",
+      "image": "/images/winter-tree-1-2023.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Sold",
+      "featured": false
     }
   ]
 }
