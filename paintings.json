@@ -545,6 +545,32 @@
       "status": "Available",
       "price": "$500",
       "featured": false
+    },
+    {
+      "title": "Sunflowers 26-1",
+      "image": "/images/sunflwoers-26-1.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "12x9\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
+    },
+    {
+      "title": "Sunflowers 26-2",
+      "image": "/images/sunflowers-26-2.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "12x9\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
     }
   ]
 }
