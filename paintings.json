@@ -53,7 +53,7 @@
       "year": 2025,
       "status": "Available",
       "price": "$450",
-      "featured": true,
+      "featured": false,
       "notes": "Painted en plein air at Centennial Park in Mississauga."
     },
     {
@@ -72,7 +72,6 @@
       "title": "The Last of the Sunflowers",
       "image": "/images/the-last-of-the-sunflowers.jpg",
       "categories": [
-        "Sunflowers Series",
         "Fall"
       ],
       "dimensions": "16 × 20\"",
@@ -264,7 +263,7 @@
       "year": 2026,
       "status": "Available",
       "price": "$500",
-      "featured": false
+      "featured": true
     },
     {
       "title": "Still Life - Flowers",
