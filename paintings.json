@@ -643,6 +643,19 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
+      "price": "$200",
+      "featured": false
+    },
+    {
+      "title": "Daffodils-1",
+      "image": "/images/daffodils.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "8x10\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
       "price": "$150",
       "featured": false
     }
