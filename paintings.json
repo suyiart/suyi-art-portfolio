@@ -832,6 +832,18 @@
       "status": "Available",
       "price": "$400",
       "featured": false
+    },
+    {
+      "title": "Winter River -2 ",
+      "image": "/images/winter-scene-2.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Available",
+      "price": "$400",
+      "featured": false
     }
   ]
 }
