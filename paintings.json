@@ -792,6 +792,7 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
+      "year": 2026,
       "status": "Sold",
       "featured": false
     },
@@ -803,6 +804,7 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
+      "year": 2026,
       "status": "Sold",
       "featured": false
     },
@@ -841,6 +843,18 @@
       "year": 2024,
       "status": "Available",
       "price": "$400",
+      "featured": false
+    },
+    {
+      "title": "February Light",
+      "image": "/images/feburay-light-from-kichen-window.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Sold",
       "featured": false
     }
   ]
