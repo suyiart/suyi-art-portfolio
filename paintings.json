@@ -434,6 +434,7 @@
       ],
       "dimensions": "18x24\"",
       "medium": "Oil on canvas",
+      "year": 2026,
       "status": "Available",
       "price": "$600",
       "featured": false
@@ -462,6 +463,61 @@
       "year": 2023,
       "status": "Available",
       "price": "$450",
+      "featured": false
+    },
+    {
+      "title": "Holiday Season-1 ",
+      "image": "/images/christmas-2024.jpg",
+      "categories": [
+        "Winter",
+        "Still Life"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Available",
+      "price": "$300",
+      "featured": false
+    },
+    {
+      "title": "Holiday Season -2",
+      "image": "/images/holiday-season-2025.jpg",
+      "categories": [
+        "Winter",
+        "Still Life"
+      ],
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$300",
+      "featured": false
+    },
+    {
+      "title": "Holiday Season",
+      "image": "/images/img-7291.jpg",
+      "categories": [
+        "Still Life",
+        "Winter"
+      ],
+      "dimensions": "12x9\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$200",
+      "featured": false
+    },
+    {
+      "title": "Still Life - Spring",
+      "image": "/images/still-life-in-spring-26.jpg",
+      "categories": [
+        "Still Life",
+        "Spring"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$300",
       "featured": false
     }
   ]
