@@ -856,6 +856,19 @@
       "year": 2026,
       "status": "Sold",
       "featured": false
+    },
+    {
+      "title": "Late Autumn Sunflowers",
+      "image": "/images/late-fall-sunflowers.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "12x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
     }
   ]
 }
