@@ -105,6 +105,8 @@
       ],
       "dimensions": "16 × 12\"",
       "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
       "featured": false,
       "notes": "Alla prima portrait exploring warm and cool shadow planes with confident brushwork."
     },
@@ -198,6 +200,18 @@
       "status": "Available",
       "price": "$350",
       "featured": false
+    },
+    {
+      "title": "Early Spring Willow",
+      "image": "/images/early-spring-willow.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$500",
+      "featured": true
     }
   ]
 }
