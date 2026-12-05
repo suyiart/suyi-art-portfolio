@@ -758,6 +758,19 @@
       "status": "Available",
       "price": "$400",
       "featured": false
+    },
+    {
+      "title": "The Living Pond",
+      "image": "/images/the-living-pond.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "9x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
     }
   ]
 }
