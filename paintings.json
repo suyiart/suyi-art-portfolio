@@ -783,6 +783,17 @@
       "year": -2,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Credit River Fall",
+      "image": "/images/credit-river.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "status": "Sold",
+      "featured": false
     }
   ]
 }
