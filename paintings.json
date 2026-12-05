@@ -895,6 +895,19 @@
       "status": "Available",
       "price": "$350",
       "featured": false
+    },
+    {
+      "title": "Winter Willow",
+      "image": "/images/winter-willow-3.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "20x16\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$500",
+      "featured": false
     }
   ]
 }
