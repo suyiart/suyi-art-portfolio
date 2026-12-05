@@ -771,6 +771,18 @@
       "status": "Available",
       "price": "$250",
       "featured": false
+    },
+    {
+      "title": "Figurative-1",
+      "image": "/images/life-drawing-1.jpg",
+      "categories": [
+        "Figurative"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "pastel on paper",
+      "year": -2,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
