@@ -437,6 +437,18 @@
       "status": "Available",
       "price": "$600",
       "featured": false
+    },
+    {
+      "title": "Autumn 24",
+      "image": "/images/2024-fall-2a.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
