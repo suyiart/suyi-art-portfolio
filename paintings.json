@@ -869,6 +869,19 @@
       "status": "Available",
       "price": "$350",
       "featured": false
+    },
+    {
+      "title": "Sunflowers in Snow",
+      "image": "/images/early-snowfall-2025.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
     }
   ]
 }
