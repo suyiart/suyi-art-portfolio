@@ -730,7 +730,33 @@
       "medium": "Oil on canvas",
       "year": 2021,
       "status": "Available",
-      "price": "$350",
+      "price": "$400",
+      "featured": false
+    },
+    {
+      "title": "Two Lily Flowers",
+      "image": "/images/hawkins-suyi-attraction-oil-2023.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2021,
+      "status": "Available",
+      "price": "$400",
+      "featured": false
+    },
+    {
+      "title": "Water Lilies",
+      "image": "/images/lily-2-2023.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$400",
       "featured": false
     }
   ]
