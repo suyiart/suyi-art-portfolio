@@ -908,6 +908,19 @@
       "status": "Available",
       "price": "$500",
       "featured": false
+    },
+    {
+      "title": "Later Summer Glow",
+      "image": "/images/late-summer-glow.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$400",
+      "featured": false
     }
   ]
 }
