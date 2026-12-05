@@ -519,6 +519,19 @@
       "status": "Available",
       "price": "$300",
       "featured": false
+    },
+    {
+      "title": "Flowers and Apples",
+      "image": "/images/flowers-and-apples.jpg",
+      "categories": [
+        "Still Life"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Available",
+      "price": "$450",
+      "featured": false
     }
   ]
 }
