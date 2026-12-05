@@ -882,6 +882,19 @@
       "status": "Available",
       "price": "$350",
       "featured": false
+    },
+    {
+      "title": "Yellow Flowers",
+      "image": "/images/yellow-flowers-2023.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$280",
+      "featured": false
     }
   ]
 }
