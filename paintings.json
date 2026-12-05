@@ -425,6 +425,18 @@
       "year": 2023,
       "status": "Sold",
       "featured": false
+    },
+    {
+      "title": "Backcountry Muskoka",
+      "image": "/images/backcountry-muskoka.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "18x24\"",
+      "medium": "Oil on canvas",
+      "status": "Available",
+      "price": "$600",
+      "featured": false
     }
   ]
 }
