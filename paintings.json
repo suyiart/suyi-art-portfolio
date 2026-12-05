@@ -632,6 +632,19 @@
       "status": "Available",
       "price": "$250",
       "featured": false
+    },
+    {
+      "title": "Daffodils-2",
+      "image": "/images/daffodils-early-spring-26.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "9x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$150",
+      "featured": false
     }
   ]
 }
