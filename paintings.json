@@ -207,11 +207,51 @@
       "categories": [
         "Spring"
       ],
+      "dimensions": "20x16\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$500",
+      "price": "$550",
       "featured": true
+    },
+    {
+      "title": "Early Spring 26-1",
+      "image": "/images/early-spring-26-1.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "14x11\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$450",
+      "featured": false
+    },
+    {
+      "title": "Early Spring 26-2",
+      "image": "/images/suyi-early-spring-2026.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "18x24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": false
+    },
+    {
+      "title": "Turning Season",
+      "image": "/images/the-turning-season.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "18x24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": false
     }
   ]
 }
