@@ -364,6 +364,19 @@
       "status": "Available",
       "price": "$350",
       "featured": false
+    },
+    {
+      "title": "Credit River Fall 26",
+      "image": "/images/creadit-river-fall-26-3.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$500",
+      "featured": false
     }
   ]
 }
