@@ -598,6 +598,19 @@
       "status": "Sold",
       "price": "$500",
       "featured": false
+    },
+    {
+      "title": "Yellow at Dock",
+      "image": "/images/yellow-at-the-dock.jpg",
+      "categories": [
+        "Marina Series"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$500",
+      "featured": false
     }
   ]
 }
