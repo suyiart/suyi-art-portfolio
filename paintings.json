@@ -570,6 +570,20 @@
       "status": "Available",
       "price": "$250",
       "featured": false
+    },
+    {
+      "title": "Resting Boats",
+      "image": "/images/hawkins-suyi-resting-boats-oil.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16x20",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$550",
+      "featured": false
     }
   ]
 }
