@@ -449,6 +449,20 @@
       "year": 2023,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Tannery Park",
+      "image": "/images/tannery-park.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$450",
+      "featured": false
     }
   ]
 }
