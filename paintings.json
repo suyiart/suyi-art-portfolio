@@ -60,7 +60,8 @@
       "title": "By the Marina",
       "image": "/images/by-the-marina-2025.jpg",
       "categories": [
-        "Marina Series"
+        "Marina Series",
+        "Summer"
       ],
       "dimensions": "16 × 20\"",
       "medium": "Oil on canvas",
@@ -72,7 +73,8 @@
       "title": "The Last of the Sunflowers",
       "image": "/images/the-last-of-the-sunflowers.jpg",
       "categories": [
-        "Fall"
+        "Fall",
+        "Sunflowers Series"
       ],
       "dimensions": "16 × 20\"",
       "medium": "Oil on canvas",
@@ -210,7 +212,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$550",
+      "price": "$600",
       "featured": true
     },
     {
@@ -262,7 +264,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$500",
+      "price": "$550",
       "featured": true
     },
     {
@@ -298,8 +300,7 @@
       "title": "Red Boat",
       "image": "/images/red-boat.jpg",
       "categories": [
-        "Marina Series",
-        "Summer"
+        "Marina Series"
       ],
       "dimensions": "16x12\"",
       "medium": "Oil on canvas",
@@ -312,8 +313,7 @@
       "title": "By the Marina 26-1",
       "image": "/images/by-the-marina-26-1.jpg",
       "categories": [
-        "Marina Series",
-        "Summer"
+        "Marina Series"
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
@@ -326,8 +326,7 @@
       "title": "By the Marina 26-3",
       "image": "/images/by-the-marina-26-3.jpg",
       "categories": [
-        "Marina Series",
-        "Summer"
+        "Marina Series"
       ],
       "dimensions": "9x12\"",
       "medium": "Oil on canvas",
@@ -340,8 +339,7 @@
       "title": "By the Marina 26-4",
       "image": "/images/by-the-marina-26-4.jpg",
       "categories": [
-        "Marina Series",
-        "Summer"
+        "Marina Series"
       ],
       "dimensions": "9x12\"",
       "medium": "Oil on canvas",
@@ -354,8 +352,7 @@
       "title": "Yellow and Red",
       "image": "/images/yellow-and-red.jpg",
       "categories": [
-        "Marina Series",
-        "Summer"
+        "Marina Series"
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
@@ -461,7 +458,7 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$450",
+      "price": "$500",
       "featured": false
     },
     {
@@ -509,8 +506,7 @@
       "title": "Still Life - Spring",
       "image": "/images/still-life-in-spring-26.jpg",
       "categories": [
-        "Still Life",
-        "Spring"
+        "Still Life"
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
@@ -542,7 +538,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$500",
+      "price": "$550",
       "featured": false
     },
     {
@@ -622,6 +618,19 @@
       "year": 2025,
       "status": "Available",
       "price": "$500",
+      "featured": false
+    },
+    {
+      "title": "Erindale Park",
+      "image": "/images/credit-river-bridge.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "14x11\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$250",
       "featured": false
     }
   ]
