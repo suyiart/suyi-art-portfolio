@@ -950,6 +950,19 @@
       "status": "Available",
       "price": "$500",
       "featured": false
+    },
+    {
+      "title": "Kariya Park Fall",
+      "image": "/images/kriya-park-2.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2022,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
     }
   ]
 }
