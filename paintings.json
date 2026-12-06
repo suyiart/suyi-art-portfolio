@@ -1031,6 +1031,18 @@
       "year": 2024,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Figurative Study in Nature",
+      "image": "/images/img-3720.jpeg",
+      "categories": [
+        "Figurative"
+      ],
+      "dimensions": "14x11\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
