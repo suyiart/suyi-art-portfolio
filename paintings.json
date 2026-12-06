@@ -28,19 +28,6 @@
       "featured": true
     },
     {
-      "title": "Wilted Flower Bouquet",
-      "image": "/images/wilted-flower-bouquet.jpg",
-      "categories": [
-        "Still Life & Flowers"
-      ],
-      "dimensions": "16x20\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
-      "featured": true
-    },
-    {
       "title": "Turning Season",
       "image": "/images/the-turning-season.jpg",
       "categories": [
@@ -52,6 +39,19 @@
       "status": "Available",
       "price": "$600",
       "featured": false
+    },
+    {
+      "title": "Wilted Flower Bouquet",
+      "image": "/images/wilted-flower-bouquet.jpg",
+      "categories": [
+        "Still Life & Flowers"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": true
     },
     {
       "title": "Early Spring Willow",
@@ -184,7 +184,7 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$500",
+      "price": "$400",
       "featured": false,
       "notes": "Plein air painting Fall 2025 at Riverwood Garden. "
     },
@@ -308,19 +308,6 @@
       "featured": false
     },
     {
-      "title": "Autumn Still Life 24-1",
-      "image": "/images/autum-still-life.jpg",
-      "categories": [
-        "Still Life & Flowers"
-      ],
-      "dimensions": "16x12",
-      "medium": "Oil on panel",
-      "year": 2025,
-      "status": "Available",
-      "price": "$250",
-      "featured": false
-    },
-    {
       "title": "By the Marina 26-4",
       "image": "/images/by-the-marina-26-4.jpg",
       "categories": [
@@ -397,19 +384,6 @@
       "featured": false
     },
     {
-      "title": "Fall Sailing",
-      "image": "/images/fall-sailing.jpg",
-      "categories": [
-        "Marina Series",
-        "Fall"
-      ],
-      "dimensions": "16x20\"",
-      "medium": "Oil on canvas",
-      "year": 2023,
-      "status": "Sold",
-      "featured": false
-    },
-    {
       "title": "Winter Willow",
       "image": "/images/winter-tree-1-2023.jpg",
       "categories": [
@@ -444,6 +418,19 @@
       "year": 2023,
       "status": "Available",
       "price": "300",
+      "featured": false
+    },
+    {
+      "title": "The Living Pond",
+      "image": "/images/the-living-pond.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "9x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$250",
       "featured": false
     },
     {
@@ -594,6 +581,19 @@
       "featured": false
     },
     {
+      "title": "Autumn Still Life 24-1",
+      "image": "/images/autum-still-life.jpg",
+      "categories": [
+        "Still Life & Flowers"
+      ],
+      "dimensions": "16x12",
+      "medium": "Oil on panel",
+      "year": 2025,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
+    },
+    {
       "title": "End of Season",
       "image": "/images/end-of-season.jpg",
       "categories": [
@@ -735,19 +735,6 @@
       "featured": false
     },
     {
-      "title": "The Living Pond",
-      "image": "/images/the-living-pond.jpg",
-      "categories": [
-        "Summer"
-      ],
-      "dimensions": "9x12\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$250",
-      "featured": false
-    },
-    {
       "title": "River and Rocks",
       "image": "/images/river-and-rocks.jpg",
       "categories": [
@@ -756,6 +743,19 @@
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
       "year": 2026,
+      "status": "Sold",
+      "featured": false
+    },
+    {
+      "title": "Fall Sailing",
+      "image": "/images/fall-sailing.jpg",
+      "categories": [
+        "Marina Series",
+        "Fall"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
       "status": "Sold",
       "featured": false
     },
