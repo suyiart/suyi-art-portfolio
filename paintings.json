@@ -773,7 +773,7 @@
       "featured": false
     },
     {
-      "title": "Figurative-1",
+      "title": "Figurative 1",
       "image": "/images/life-drawing-1.jpg",
       "categories": [
         "Figurative"
@@ -936,7 +936,7 @@
       "featured": false
     },
     {
-      "title": "Figurative-4",
+      "title": "Figurative 4",
       "image": "/images/img-4386.jpeg",
       "categories": [
         "Figurative"
@@ -958,6 +958,18 @@
       "year": 2025,
       "status": "Available",
       "price": "$600",
+      "featured": false
+    },
+    {
+      "title": "Figurative 3",
+      "image": "/images/fullsizerender-5.jpeg",
+      "categories": [
+        "Figurative"
+      ],
+      "dimensions": "16x12",
+      "medium": "pastel on paper",
+      "year": 2026,
+      "status": "Available",
       "featured": false
     }
   ]
