@@ -1019,6 +1019,18 @@
       "year": 2021,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Figurative 10",
+      "image": "/images/fullsizerender-6.jpeg",
+      "categories": [
+        "Figurative"
+      ],
+      "dimensions": "14x11\"",
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
