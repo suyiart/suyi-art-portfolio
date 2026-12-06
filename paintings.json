@@ -15,6 +15,20 @@
       "notes": "Painted from memory of Fisherman's Wharf in Victoria, British Columbia — exploring bright harbour colours dancing over deep water reflections."
     },
     {
+      "title": "Still Life - Flowers",
+      "image": "/images/still-life-flowers.jpg",
+      "categories": [
+        "Sunflowers Series",
+        "Fall"
+      ],
+      "dimensions": "30x24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$900",
+      "featured": true
+    },
+    {
       "title": "Horseshoe Valley",
       "image": "/images/horseshoe-valley.jpg",
       "categories": [
@@ -255,18 +269,17 @@
       "featured": true
     },
     {
-      "title": "Still Life - Flowers",
-      "image": "/images/still-life-flowers.jpg",
+      "title": "Sunflowers in September",
+      "image": "/images/sunflowers-in-september.jpg",
       "categories": [
-        "Sunflowers Series",
-        "Fall"
+        "Sunflowers Series"
       ],
-      "dimensions": "30x24\"",
+      "dimensions": "20x16\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$900",
-      "featured": true
+      "price": "$550",
+      "featured": false
     },
     {
       "title": "Yellow Boat",
@@ -515,19 +528,6 @@
       "featured": false
     },
     {
-      "title": "Sunflowers in September",
-      "image": "/images/sunflowers-in-september.jpg",
-      "categories": [
-        "Sunflowers Series"
-      ],
-      "dimensions": "20x16\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$550",
-      "featured": false
-    },
-    {
       "title": "Sunflowers 26-1",
       "image": "/images/sunflwoers-26-1.jpg",
       "categories": [
@@ -710,6 +710,18 @@
       "featured": false
     },
     {
+      "title": "Credit River Fall",
+      "image": "/images/credit-river.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Sold",
+      "featured": false
+    },
+    {
       "title": "Water Lilies",
       "image": "/images/lily-2-2023.jpg",
       "categories": [
@@ -733,18 +745,6 @@
       "year": 2026,
       "status": "Available",
       "price": "$250",
-      "featured": false
-    },
-    {
-      "title": "Credit River Fall",
-      "image": "/images/credit-river.jpg",
-      "categories": [
-        "Fall"
-      ],
-      "dimensions": "16x20\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Sold",
       "featured": false
     },
     {
