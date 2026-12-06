@@ -976,6 +976,19 @@
       "status": "Available",
       "price": "$450",
       "featured": false
+    },
+    {
+      "title": "Credit River Fall 24",
+      "image": "/images/nov-8-1.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2022,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
     }
   ]
 }
