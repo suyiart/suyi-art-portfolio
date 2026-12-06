@@ -122,6 +122,19 @@
       "notes": "Painted en plein air at Centennial Park in Mississauga."
     },
     {
+      "title": "Sunflowers in September",
+      "image": "/images/sunflowers-in-september.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "20x16\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$550",
+      "featured": false
+    },
+    {
       "title": "By the Marina",
       "image": "/images/by-the-marina-2025.jpg",
       "categories": [
@@ -133,21 +146,6 @@
       "year": 2025,
       "status": "Private Collection",
       "featured": true
-    },
-    {
-      "title": "The Last of the Sunflowers",
-      "image": "/images/the-last-of-the-sunflowers.jpg",
-      "categories": [
-        "Fall",
-        "Sunflowers Series"
-      ],
-      "dimensions": "16 × 20\"",
-      "medium": "Oil on canvas",
-      "year": 2023,
-      "status": "Available",
-      "price": "$500",
-      "featured": false,
-      "notes": "Plein air painting Fall 2025 at Riverwood Garden. "
     },
     {
       "title": "Studio Still Life-1",
@@ -174,6 +172,21 @@
       "year": 2026,
       "status": "Sold",
       "featured": false
+    },
+    {
+      "title": "The Last of the Sunflowers",
+      "image": "/images/the-last-of-the-sunflowers.jpg",
+      "categories": [
+        "Fall",
+        "Sunflowers Series"
+      ],
+      "dimensions": "16 × 20\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$500",
+      "featured": false,
+      "notes": "Plein air painting Fall 2025 at Riverwood Garden. "
     },
     {
       "title": "Early Spring",
@@ -252,19 +265,6 @@
       "year": 2026,
       "status": "Available",
       "price": "$450",
-      "featured": false
-    },
-    {
-      "title": "Sunflowers in September",
-      "image": "/images/sunflowers-in-september.jpg",
-      "categories": [
-        "Sunflowers Series"
-      ],
-      "dimensions": "20x16\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$550",
       "featured": false
     },
     {
