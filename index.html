@@ -879,7 +879,7 @@
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer">
-      <a href="#collections" onclick="closeMobile(); setViewMode('collections')">Collections (4 + 4)</a>
+      <a href="#collections" onclick="closeMobile(); setViewMode('collections')">Collections (3 + 4)</a>
       <div class="mobile-cats" id="mobileCats"></div>
       <a href="#collections" onclick="closeMobile(); openGalleryCategory('All')">View All Paintings</a>
       <a href="#about" onclick="closeMobile()">About</a>
@@ -914,10 +914,10 @@
         <div>
           <div class="eyebrow">Portfolio</div>
           <h2 class="section-title" id="portfolioHeading">Collections</h2>
-          <p class="section-desc" id="portfolioSub">Browse four featured subject series and four seasonal collections.</p>
+         <p class="section-desc" id="portfolioSub">Browse three featured subject series and four seasonal collections.</p>
         </div>
         <div class="view-switcher" role="tablist">
-          <button class="view-btn active" id="btnCollectionsView" onclick="setViewMode('collections')">Collections (4 + 4)</button>
+         <button class="view-btn active" id="btnCollectionsView" onclick="setViewMode('collections')">Collections (3 + 4)</button>
           <button class="view-btn" id="btnGalleryView" onclick="setViewMode('gallery')">All Paintings</button>
         </div>
       </div>
@@ -925,7 +925,7 @@
       <div id="collectionsViewContainer">
         <div class="collections-group">
           <div class="group-label">Subjects &amp; Series</div>
-          <div class="collections-grid" id="subjectsGrid"></div>
+          <div class="collections-grid" id="subjectsGrid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));"></div>
         </div>
         <div class="collections-group">
           <div class="group-label">Through the Seasons</div>
