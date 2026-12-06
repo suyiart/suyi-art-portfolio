@@ -81,6 +81,19 @@
       "notes": "Inspired by a cross-country skiing trip in northern Ontario in January 2026. "
     },
     {
+      "title": "Peak of Fall",
+      "image": "/images/peak-of-fall-2026.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "20x16\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$550",
+      "featured": true
+    },
+    {
       "title": "Credit River Fall",
       "image": "/images/hawkins-suyi-creditriverfall2025-oil.jpg",
       "categories": [
@@ -240,19 +253,6 @@
       "status": "Available",
       "price": "$450",
       "featured": false
-    },
-    {
-      "title": "Peak of Fall",
-      "image": "/images/peak-of-fall-2026.jpg",
-      "categories": [
-        "Fall"
-      ],
-      "dimensions": "20x16\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$550",
-      "featured": true
     },
     {
       "title": "Sunflowers in September",
