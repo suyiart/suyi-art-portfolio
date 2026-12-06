@@ -971,6 +971,18 @@
       "year": 2026,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Figurative 5",
+      "image": "/images/fullsizerender-4.jpeg",
+      "categories": [
+        "Figurative"
+      ],
+      "dimensions": "16x12",
+      "medium": "pastel on paper",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
