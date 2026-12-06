@@ -1032,18 +1032,6 @@
       "year": 2026,
       "status": "Available",
       "featured": false
-    },
-    {
-      "title": "Figurative 4",
-      "image": "/images/fullsizerender-9.jpeg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "14x11\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "featured": false
     }
   ]
 }
