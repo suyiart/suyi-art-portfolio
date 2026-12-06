@@ -88,7 +88,7 @@
       "title": "Studio Still Life-1",
       "image": "/images/birthbouquet-2025.jpg",
       "categories": [
-        "Still Life"
+        "Still Life & Flowers"
       ],
       "dimensions": "16 × 12\"",
       "medium": "Oil on panel",
@@ -97,19 +97,6 @@
       "price": "$350",
       "featured": false,
       "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
-    },
-    {
-      "title": "Portrait Study I",
-      "image": "/images/new-year-portrait-of-laura.jpg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "16 × 12\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Private Collection",
-      "featured": false,
-      "notes": "Alla prima portrait exploring warm and cool shadow planes with confident brushwork."
     },
     {
       "title": "Credit River Early Spring",
@@ -127,7 +114,7 @@
       "title": "Wilted Flower Bouquet",
       "image": "/images/wilted-flower-bouquet.jpg",
       "categories": [
-        "Still Life"
+        "Still Life & Flowers"
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
@@ -167,7 +154,7 @@
       "title": "Autumn Still Life 24-1",
       "image": "/images/autum-still-life.jpg",
       "categories": [
-        "Still Life"
+        "Still Life & Flowers"
       ],
       "dimensions": "16x12",
       "medium": "Oil on panel",
@@ -180,7 +167,7 @@
       "title": "Autumn Still Life 24-2",
       "image": "/images/autum-still-life-2.jpg",
       "categories": [
-        "Still Life"
+        "Still Life & Flowers"
       ],
       "dimensions": "16x12\"",
       "medium": "Oil on canvas",
@@ -272,7 +259,6 @@
       "image": "/images/still-life-flowers.jpg",
       "categories": [
         "Sunflowers Series",
-        "Still Life",
         "Fall"
       ],
       "dimensions": "30x24\"",
@@ -466,7 +452,7 @@
       "image": "/images/christmas-2024.jpg",
       "categories": [
         "Winter",
-        "Still Life"
+        "Still Life & Flowers"
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
@@ -480,7 +466,7 @@
       "image": "/images/holiday-season-2025.jpg",
       "categories": [
         "Winter",
-        "Still Life"
+        "Still Life & Flowers"
       ],
       "medium": "Oil on canvas",
       "year": 2023,
@@ -492,8 +478,8 @@
       "title": "Holiday Season",
       "image": "/images/img-7291.jpg",
       "categories": [
-        "Still Life",
-        "Winter"
+        "Winter",
+        "Still Life & Flowers"
       ],
       "dimensions": "12x9\"",
       "medium": "Oil on canvas",
@@ -506,7 +492,7 @@
       "title": "Still Life - Spring",
       "image": "/images/still-life-in-spring-26.jpg",
       "categories": [
-        "Still Life"
+        "Still Life & Flowers"
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
@@ -519,7 +505,7 @@
       "title": "Flowers and Apples",
       "image": "/images/flowers-and-apples.jpg",
       "categories": [
-        "Still Life"
+        "Still Life & Flowers"
       ],
       "dimensions": "16x12\"",
       "medium": "Oil on canvas",
@@ -686,18 +672,6 @@
       "featured": false
     },
     {
-      "title": "Figurative 2",
-      "image": "/images/life-drawing-2-1.jpg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "16x12\"",
-      "medium": "pastel on paper",
-      "year": 2026,
-      "status": "Available",
-      "featured": false
-    },
-    {
       "title": "Lily Pond",
       "image": "/images/hidden-lily-pond.jpg",
       "categories": [
@@ -759,18 +733,6 @@
       "year": 2026,
       "status": "Available",
       "price": "$250",
-      "featured": false
-    },
-    {
-      "title": "Figurative 1",
-      "image": "/images/life-drawing-1.jpg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "16x12\"",
-      "medium": "pastel on paper",
-      "year": 2025,
-      "status": "Available",
       "featured": false
     },
     {
@@ -935,90 +897,6 @@
       "year": 2025,
       "status": "Available",
       "price": "$600",
-      "featured": false
-    },
-    {
-      "title": "Figurative 3",
-      "image": "/images/fullsizerender-5.jpeg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "16x12\"",
-      "medium": "pastel on paper",
-      "year": 2026,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "Figurative 5",
-      "image": "/images/fullsizerender-4.jpeg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "16x12",
-      "medium": "pastel on paper",
-      "year": 2026,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "Figurative 6",
-      "image": "/images/fullsizerender-3.jpeg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "16x12\"",
-      "medium": "pastel on paper",
-      "year": 2026,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "Figurative 8",
-      "image": "/images/fullsizerender-8.jpeg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "16x12",
-      "medium": "Oil on panel",
-      "year": 2024,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "Portrait Study 2",
-      "image": "/images/fullsizerender-7.jpeg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "16x12\"",
-      "medium": "Oil on canvas",
-      "year": 2023,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "Figurative 10",
-      "image": "/images/fullsizerender-6.jpeg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "14x11\"",
-      "medium": "Oil on canvas",
-      "year": 2024,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "Figurative Study in Nature",
-      "image": "/images/img-3720.jpeg",
-      "categories": [
-        "Figurative"
-      ],
-      "dimensions": "14x11\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
       "featured": false
     }
   ]
