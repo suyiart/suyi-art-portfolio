@@ -29,6 +29,19 @@
       "featured": true
     },
     {
+      "title": "Wilted Flower Bouquet",
+      "image": "/images/wilted-flower-bouquet.jpg",
+      "categories": [
+        "Still Life & Flowers"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": true
+    },
+    {
       "title": "Horseshoe Valley",
       "image": "/images/horseshoe-valley.jpg",
       "categories": [
@@ -123,19 +136,6 @@
       "year": 2026,
       "status": "Sold",
       "featured": false
-    },
-    {
-      "title": "Wilted Flower Bouquet",
-      "image": "/images/wilted-flower-bouquet.jpg",
-      "categories": [
-        "Still Life & Flowers"
-      ],
-      "dimensions": "16x20\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
-      "featured": true
     },
     {
       "title": "Early Spring",
