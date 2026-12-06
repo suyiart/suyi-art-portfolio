@@ -885,6 +885,56 @@
       "status": "Available",
       "price": "$600",
       "featured": false
+    },
+    {
+      "title": "Killarney Park 1",
+      "image": "/images/img-4401.jpeg",
+      "categories": [
+        "Summer"
+      ],
+      "medium": "Oil on canvas",
+      "year": 2021,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
+    },
+    {
+      "title": "Killarney Park 2",
+      "image": "/images/img-4400.jpeg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "18x24”",
+      "medium": "Oil on canvas",
+      "year": 2021,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
+    },
+    {
+      "title": "Killarney Park 3",
+      "image": "/images/img-4399.jpeg",
+      "categories": [
+        "Summer"
+      ],
+      "medium": "Acrylic on canvas",
+      "year": 2021,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
+    },
+    {
+      "title": "Autumn Colours ",
+      "image": "/images/img-4398.jpeg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "24x20”",
+      "medium": "Acrylic on canvas",
+      "year": 2020,
+      "status": "Available",
+      "price": "$380",
+      "featured": false
     }
   ]
 }
