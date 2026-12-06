@@ -946,6 +946,19 @@
       "year": 2026,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "September Sunflowers",
+      "image": "/images/fullsizerender-1.jpeg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "18x24\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$600",
+      "featured": false
     }
   ]
 }
