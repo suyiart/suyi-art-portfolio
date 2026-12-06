@@ -935,6 +935,19 @@
       "status": "Available",
       "price": "$380",
       "featured": false
+    },
+    {
+      "title": "Kariya Park Spring",
+      "image": "/images/img-0187.jpeg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "20x16”",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$500",
+      "featured": false
     }
   ]
 }
