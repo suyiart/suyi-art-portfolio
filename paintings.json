@@ -1007,6 +1007,18 @@
       "year": 2024,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Portrait Study 2",
+      "image": "/images/fullsizerender-7.jpeg",
+      "categories": [
+        "Figurative"
+      ],
+      "dimensions": "16x12",
+      "medium": "Oil on canvas",
+      "year": 2021,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
