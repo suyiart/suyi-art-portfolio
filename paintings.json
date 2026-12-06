@@ -673,17 +673,6 @@
       "featured": false
     },
     {
-      "title": "Figurative-1",
-      "image": "/images/life-drawing-2.jpg",
-      "categories": [
-        "Figurative"
-      ],
-      "medium": "Pastel on paper",
-      "year": 2026,
-      "status": "Available",
-      "featured": false
-    },
-    {
       "title": "Flowers in Garden",
       "image": "/images/yellow-flowers-2023.jpg",
       "categories": [
@@ -780,7 +769,7 @@
       ],
       "dimensions": "16x12\"",
       "medium": "pastel on paper",
-      "year": -2,
+      "year": 2025,
       "status": "Available",
       "featured": false
     },
@@ -966,7 +955,7 @@
       "categories": [
         "Figurative"
       ],
-      "dimensions": "16x12",
+      "dimensions": "16x12\"",
       "medium": "pastel on paper",
       "year": 2026,
       "status": "Available",
@@ -1014,7 +1003,7 @@
       "categories": [
         "Figurative"
       ],
-      "dimensions": "16x12",
+      "dimensions": "16x12\"",
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
