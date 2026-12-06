@@ -443,6 +443,7 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
+      "price": "300",
       "featured": false
     },
     {
@@ -456,7 +457,7 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$500",
+      "price": "$400",
       "featured": false
     },
     {
