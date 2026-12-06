@@ -148,20 +148,6 @@
       "featured": true
     },
     {
-      "title": "Studio Still Life-1",
-      "image": "/images/birthbouquet-2025.jpg",
-      "categories": [
-        "Still Life & Flowers"
-      ],
-      "dimensions": "16 × 12\"",
-      "medium": "Oil on panel",
-      "year": 2020,
-      "status": "Available",
-      "price": "$350",
-      "featured": false,
-      "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
-    },
-    {
       "title": "Credit River Early Spring",
       "image": "/images/credit-rivers-early-spring.jpg",
       "categories": [
@@ -171,6 +157,20 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Sold",
+      "featured": false
+    },
+    {
+      "title": "Yellow Boat",
+      "image": "/images/yellow-boat.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$450",
       "featured": false
     },
     {
@@ -189,6 +189,19 @@
       "notes": "Plein air painting Fall 2025 at Riverwood Garden. "
     },
     {
+      "title": "Late Autumn Sunflowers",
+      "image": "/images/late-fall-sunflowers.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "12x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
+    },
+    {
       "title": "Early Spring",
       "image": "/images/suyi-early-spring-2026.jpg",
       "categories": [
@@ -200,6 +213,20 @@
       "status": "Available",
       "price": "$600",
       "featured": false
+    },
+    {
+      "title": "Studio Still Life-1",
+      "image": "/images/birthbouquet-2025.jpg",
+      "categories": [
+        "Still Life & Flowers"
+      ],
+      "dimensions": "16 × 12\"",
+      "medium": "Oil on panel",
+      "year": 2020,
+      "status": "Available",
+      "price": "$350",
+      "featured": false,
+      "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
     },
     {
       "title": "After the Snowstorm",
@@ -214,32 +241,6 @@
       "price": "$600",
       "featured": false,
       "notes": "Credit River Winter"
-    },
-    {
-      "title": "Autumn Still Life 24-1",
-      "image": "/images/autum-still-life.jpg",
-      "categories": [
-        "Still Life & Flowers"
-      ],
-      "dimensions": "16x12",
-      "medium": "Oil on panel",
-      "year": 2025,
-      "status": "Available",
-      "price": "$250",
-      "featured": false
-    },
-    {
-      "title": "Autumn Still Life 24-2",
-      "image": "/images/autum-still-life-2.jpg",
-      "categories": [
-        "Still Life & Flowers"
-      ],
-      "dimensions": "16x12\"",
-      "medium": "Oil on canvas",
-      "year": 2023,
-      "status": "Available",
-      "price": "$250",
-      "featured": false
     },
     {
       "title": "Crabapple Tree",
@@ -261,20 +262,6 @@
         "Spring"
       ],
       "dimensions": "14x11\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$450",
-      "featured": false
-    },
-    {
-      "title": "Yellow Boat",
-      "image": "/images/yellow-boat.jpg",
-      "categories": [
-        "Marina Series",
-        "Summer"
-      ],
-      "dimensions": "16x12\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
@@ -321,6 +308,19 @@
       "featured": false
     },
     {
+      "title": "Autumn Still Life 24-1",
+      "image": "/images/autum-still-life.jpg",
+      "categories": [
+        "Still Life & Flowers"
+      ],
+      "dimensions": "16x12",
+      "medium": "Oil on panel",
+      "year": 2025,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
+    },
+    {
       "title": "By the Marina 26-4",
       "image": "/images/by-the-marina-26-4.jpg",
       "categories": [
@@ -357,6 +357,19 @@
       "year": 2026,
       "status": "Available",
       "price": "$500",
+      "featured": false
+    },
+    {
+      "title": "Autumn Still Life 24-2",
+      "image": "/images/autum-still-life-2.jpg",
+      "categories": [
+        "Still Life & Flowers"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$250",
       "featured": false
     },
     {
@@ -792,19 +805,6 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Sold",
-      "featured": false
-    },
-    {
-      "title": "Late Autumn Sunflowers",
-      "image": "/images/late-fall-sunflowers.jpg",
-      "categories": [
-        "Sunflowers Series"
-      ],
-      "dimensions": "12x12\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$350",
       "featured": false
     },
     {
