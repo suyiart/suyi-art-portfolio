@@ -18,7 +18,7 @@
       "title": "Still Life - Flowers",
       "image": "/images/still-life-flowers.jpg",
       "categories": [
-        "Fall"
+        "Still Life & Flowers"
       ],
       "dimensions": "30x24\"",
       "medium": "Oil on canvas",
@@ -34,6 +34,32 @@
         "Still Life & Flowers"
       ],
       "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": true
+    },
+    {
+      "title": "Turning Season",
+      "image": "/images/the-turning-season.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "18x24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": false
+    },
+    {
+      "title": "Early Spring Willow",
+      "image": "/images/early-spring-willow.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "20x16\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
@@ -203,19 +229,6 @@
       "featured": false
     },
     {
-      "title": "Early Spring Willow",
-      "image": "/images/early-spring-willow.jpg",
-      "categories": [
-        "Spring"
-      ],
-      "dimensions": "20x16\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
-      "featured": true
-    },
-    {
       "title": "Early Spring 26-1",
       "image": "/images/early-spring-26-1.jpg",
       "categories": [
@@ -233,19 +246,6 @@
       "image": "/images/suyi-early-spring-2026.jpg",
       "categories": [
         "Spring"
-      ],
-      "dimensions": "18x24\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
-      "featured": false
-    },
-    {
-      "title": "Turning Season",
-      "image": "/images/the-turning-season.jpg",
-      "categories": [
-        "Fall"
       ],
       "dimensions": "18x24\"",
       "medium": "Oil on canvas",
