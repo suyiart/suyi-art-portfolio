@@ -485,11 +485,11 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$250",
+      "price": "$200",
       "featured": false
     },
     {
-      "title": "Still Life - Spring 26",
+      "title": "Red and Pink ",
       "image": "/images/still-life-in-spring-26.jpg",
       "categories": [
         "Still Life & Flowers"
@@ -590,7 +590,7 @@
       "medium": "Oil on panel",
       "year": 2024,
       "status": "Available",
-      "price": "$250",
+      "price": "$180",
       "featured": false
     },
     {
@@ -616,7 +616,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$300",
+      "price": "$250",
       "featured": false
     },
     {
@@ -642,7 +642,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$200",
+      "price": "$100",
       "featured": false
     },
     {
