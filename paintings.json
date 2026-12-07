@@ -1092,6 +1092,19 @@
       "status": "Available",
       "price": "$350",
       "featured": false
+    },
+    {
+      "title": "Corner House at Riverwood ",
+      "image": "/images/july-4-2025.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
     }
   ]
 }
