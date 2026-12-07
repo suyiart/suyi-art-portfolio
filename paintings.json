@@ -1131,6 +1131,19 @@
       "status": "Available",
       "price": "$180",
       "featured": false
+    },
+    {
+      "title": "Springtime 24",
+      "image": "/images/spring-time.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$300",
+      "featured": false
     }
   ]
 }
