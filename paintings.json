@@ -1105,6 +1105,19 @@
       "status": "Available",
       "price": "$250",
       "featured": false
+    },
+    {
+      "title": "Streetsville Early Spring",
+      "image": "/images/easter-saturday-2025.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "12x16\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
     }
   ]
 }
