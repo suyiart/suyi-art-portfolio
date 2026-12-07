@@ -1144,6 +1144,19 @@
       "status": "Available",
       "price": "$300",
       "featured": false
+    },
+    {
+      "title": "Winter Willow 2",
+      "image": "/images/winter-willow-2.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "12x9\"",
+      "medium": "Oil on canvas",
+      "year": 2022,
+      "status": "Available",
+      "price": "$150",
+      "featured": false
     }
   ]
 }
