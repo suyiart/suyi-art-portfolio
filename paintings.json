@@ -1040,6 +1040,19 @@
       "year": 2019,
       "status": "Sold",
       "featured": false
+    },
+    {
+      "title": "Riverwood Garden",
+      "image": "/images/riverwood-garden.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "12x9\"",
+      "medium": "Oil on canvas",
+      "year": 2020,
+      "status": "Available",
+      "price": "$150",
+      "featured": false
     }
   ]
 }
