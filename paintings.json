@@ -706,7 +706,6 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Sold",
-      "price": "$450",
       "featured": false
     },
     {
@@ -835,7 +834,7 @@
       "featured": false
     },
     {
-      "title": "Winter Willow",
+      "title": "Winter Willow 25",
       "image": "/images/winter-willow-3.jpg",
       "categories": [
         "Winter"
@@ -870,7 +869,7 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$350",
+      "price": "$250",
       "featured": false
     },
     {
