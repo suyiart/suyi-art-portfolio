@@ -117,7 +117,7 @@
       "medium": "Oil on panel",
       "year": 2025,
       "status": "Available",
-      "price": "$400",
+      "price": "$450",
       "featured": false,
       "notes": "Painted en plein air at Centennial Park in Mississauga."
     },
@@ -144,7 +144,7 @@
       "dimensions": "16 × 20\"",
       "medium": "Oil on canvas",
       "year": 2025,
-      "status": "Private Collection",
+      "status": "Sold",
       "featured": true
     },
     {
@@ -224,7 +224,7 @@
       "medium": "Oil on panel",
       "year": 2025,
       "status": "Available",
-      "price": "$300",
+      "price": "$250",
       "featured": false,
       "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
     },
@@ -278,7 +278,6 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$350",
       "featured": false
     },
     {
@@ -304,7 +303,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$180",
+      "price": "$250",
       "featured": false
     },
     {
@@ -317,7 +316,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$180",
+      "price": "$250",
       "featured": false
     },
     {
@@ -417,7 +416,7 @@
       "medium": "Oil on canvas",
       "year": 2024,
       "status": "Available",
-      "price": "300",
+      "price": "$450",
       "featured": false
     },
     {
@@ -498,7 +497,6 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "250",
       "featured": false
     },
     {
@@ -655,7 +653,7 @@
       "medium": "Oil on canvas",
       "year": 2024,
       "status": "Available",
-      "price": "$300",
+      "price": "$350",
       "featured": false
     },
     {
@@ -680,7 +678,7 @@
       "dimensions": "16x12\"",
       "medium": "Oil on canvas",
       "year": 2023,
-      "status": "Private Collection",
+      "status": "Sold",
       "featured": false
     },
     {
@@ -693,7 +691,7 @@
       "medium": "Oil on canvas",
       "year": 2021,
       "status": "Available",
-      "price": "$400",
+      "price": "$450",
       "featured": false
     },
     {
@@ -705,8 +703,8 @@
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
       "year": 2023,
-      "status": "Available",
-      "price": "$400",
+      "status": "Sold",
+      "price": "$450",
       "featured": false
     },
     {
@@ -731,7 +729,7 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$400",
+      "price": "$450",
       "featured": false
     },
     {
@@ -778,7 +776,7 @@
         "Winter"
       ],
       "dimensions": "16x20\"",
-      "medium": "Oil on canvas",
+      "medium": "Acrylic on canvas",
       "year": 2024,
       "status": "Available",
       "price": "$400",
@@ -790,7 +788,7 @@
       "categories": [
         "Winter"
       ],
-      "medium": "Oil on canvas",
+      "medium": "Acrylic on canvas",
       "year": 2024,
       "status": "Available",
       "price": "$400",
@@ -831,7 +829,7 @@
       "medium": "Oil on canvas",
       "year": 2024,
       "status": "Available",
-      "price": "$300",
+      "price": "$350",
       "featured": false
     },
     {
@@ -857,7 +855,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$400",
+      "price": "$450",
       "featured": false
     },
     {
@@ -894,7 +892,7 @@
       ],
       "dimensions": "18x24\"",
       "medium": "Oil on canvas",
-      "year": 2021,
+      "year": 2020,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -907,7 +905,7 @@
       ],
       "dimensions": "18x24”",
       "medium": "Oil on canvas",
-      "year": 2021,
+      "year": 2020,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -920,7 +918,7 @@
       ],
       "dimensions": "18x24\"",
       "medium": "Acrylic on canvas",
-      "year": 2021,
+      "year": 2020,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -933,7 +931,7 @@
       ],
       "dimensions": "24x20”",
       "medium": "Acrylic on canvas",
-      "year": 2020,
+      "year": 2019,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -991,32 +989,6 @@
       "featured": false
     },
     {
-      "title": "Shell Park Garden",
-      "image": "/images/shell-park.jpg",
-      "categories": [
-        "Summer"
-      ],
-      "dimensions": "11x14\"",
-      "medium": "Oil on canvas",
-      "year": 2022,
-      "status": "Available",
-      "price": "$200",
-      "featured": false
-    },
-    {
-      "title": "Sunfower Field",
-      "image": "/images/sunflower-field-2024.jpg",
-      "categories": [
-        "Sunflowers Series"
-      ],
-      "dimensions": "11x14\"",
-      "medium": "Oil on canvas",
-      "year": 2023,
-      "status": "Available",
-      "price": "$250",
-      "featured": false
-    },
-    {
       "title": "Tannery Park 2",
       "image": "/images/tannery-park-2.jpg",
       "categories": [
@@ -1026,7 +998,7 @@
       "medium": "Oil on canvas",
       "year": 2022,
       "status": "Available",
-      "price": "$180",
+      "price": "$200",
       "featured": false
     },
     {
@@ -1042,32 +1014,6 @@
       "featured": false
     },
     {
-      "title": "Riverwood Garden",
-      "image": "/images/riverwood-garden.jpg",
-      "categories": [
-        "Summer"
-      ],
-      "dimensions": "12x9\"",
-      "medium": "Oil on canvas",
-      "year": 2020,
-      "status": "Available",
-      "price": "$150",
-      "featured": false
-    },
-    {
-      "title": "Winter Creek",
-      "image": "/images/the-creek.jpg",
-      "categories": [
-        "Winter"
-      ],
-      "dimensions": "11x14\"",
-      "medium": "Acrylic  on canvas",
-      "year": 2020,
-      "status": "Available",
-      "price": "$180",
-      "featured": false
-    },
-    {
       "title": "Late Summer at Riverwood",
       "image": "/images/hawkins-suyi-a-late-summer-afternoon-among-the-sunflowers-oil.jpg",
       "categories": [
@@ -1078,19 +1024,6 @@
       "year": 2025,
       "status": "Available",
       "price": "$450",
-      "featured": false
-    },
-    {
-      "title": "Sunlit Garden at Riverwood",
-      "image": "/images/sun-lit-garden-by-the-barn.jpg",
-      "categories": [
-        "Sunflowers Series"
-      ],
-      "dimensions": "16x20",
-      "medium": "Oil on canvas",
-      "year": 2025,
-      "status": "Available",
-      "price": "$350",
       "featured": false
     },
     {
@@ -1129,7 +1062,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$180",
+      "price": "$250",
       "featured": false
     },
     {
@@ -1155,7 +1088,7 @@
       "medium": "Oil on canvas",
       "year": 2022,
       "status": "Available",
-      "price": "$150",
+      "price": "$200",
       "featured": false
     },
     {
@@ -1168,20 +1101,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$250",
-      "featured": false
-    },
-    {
-      "title": "The Peonies ",
-      "image": "/images/the-peonies.jpg",
-      "categories": [
-        "Summer"
-      ],
-      "dimensions": "12x16\"",
-      "medium": "Oil on canvas",
-      "year": 2021,
-      "status": "Available",
-      "price": "$180",
+      "price": "$300",
       "featured": false
     }
   ]
