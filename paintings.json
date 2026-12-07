@@ -1028,6 +1028,18 @@
       "status": "Available",
       "price": "$150",
       "featured": false
+    },
+    {
+      "title": "Riverwood",
+      "image": "/images/river-wood-4.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2019,
+      "status": "Sold",
+      "featured": false
     }
   ]
 }
