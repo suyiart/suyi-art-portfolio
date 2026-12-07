@@ -1066,6 +1066,19 @@
       "status": "Available",
       "price": "$150",
       "featured": false
+    },
+    {
+      "title": "Late Summer at Riverwood",
+      "image": "/images/hawkins-suyi-a-late-summer-afternoon-among-the-sunflowers-oil.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Available",
+      "price": "$400",
+      "featured": false
     }
   ]
 }
