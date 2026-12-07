@@ -958,7 +958,7 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
-      "year": 2022,
+      "year": 2021,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -999,7 +999,7 @@
       "medium": "Oil on canvas",
       "year": 2022,
       "status": "Available",
-      "price": "$200",
+      "price": "$180",
       "featured": false
     },
     {
@@ -1037,7 +1037,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$350",
+      "price": "$250",
       "featured": false
     },
     {
@@ -1050,7 +1050,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$350",
+      "price": "$250",
       "featured": false
     },
     {
@@ -1063,7 +1063,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$250",
+      "price": "$180",
       "featured": false
     },
     {
@@ -1089,7 +1089,7 @@
       "medium": "Oil on canvas",
       "year": 2022,
       "status": "Available",
-      "price": "$200",
+      "price": "$150",
       "featured": false
     },
     {
@@ -1102,7 +1102,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$300",
+      "price": "$250",
       "featured": false
     }
   ]
