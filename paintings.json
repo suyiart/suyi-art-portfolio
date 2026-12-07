@@ -1143,6 +1143,19 @@
       "status": "Available",
       "price": "$180",
       "featured": false
+    },
+    {
+      "title": "Shell Park Garden",
+      "image": "/images/shell-park.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2022,
+      "status": "Available",
+      "price": "$150",
+      "featured": false
     }
   ]
 }
