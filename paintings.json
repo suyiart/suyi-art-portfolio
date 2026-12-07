@@ -1079,6 +1079,19 @@
       "status": "Available",
       "price": "$400",
       "featured": false
+    },
+    {
+      "title": "Sunlit Garden at Riverwood",
+      "image": "/images/sun-lit-garden-by-the-barn.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "16x20",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
     }
   ]
 }
