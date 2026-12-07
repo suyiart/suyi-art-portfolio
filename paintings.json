@@ -1157,6 +1157,19 @@
       "status": "Available",
       "price": "$150",
       "featured": false
+    },
+    {
+      "title": "Streetsville Church",
+      "image": "/images/streetsville-church.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
     }
   ]
 }
