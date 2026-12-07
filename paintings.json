@@ -1104,6 +1104,19 @@
       "status": "Available",
       "price": "$250",
       "featured": false
+    },
+    {
+      "title": "Winter Creek",
+      "image": "/images/the-creek.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "12x16\"",
+      "medium": "Oil on canvas",
+      "year": 2021,
+      "status": "Available",
+      "price": "$180",
+      "featured": false
     }
   ]
 }
