@@ -1053,6 +1053,19 @@
       "status": "Available",
       "price": "$150",
       "featured": false
+    },
+    {
+      "title": "Winter Creek",
+      "image": "/images/the-creek.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Acrylic  on canvas",
+      "year": 2020,
+      "status": "Available",
+      "price": "$150",
+      "featured": false
     }
   ]
 }
