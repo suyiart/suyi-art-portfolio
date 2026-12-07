@@ -184,7 +184,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$450",
+      "price": "$500",
       "featured": false,
       "notes": "Plein air painting Fall 2025 at Riverwood Garden. "
     },
@@ -224,7 +224,7 @@
       "medium": "Oil on panel",
       "year": 2025,
       "status": "Available",
-      "price": "$250",
+      "price": "$350",
       "featured": false,
       "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
     },
@@ -457,7 +457,7 @@
       "medium": "Oil on canvas",
       "year": 2024,
       "status": "Available",
-      "price": "$250",
+      "price": "$350",
       "featured": false
     },
     {
@@ -470,7 +470,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$250",
+      "price": "$350",
       "featured": false
     },
     {
@@ -484,7 +484,7 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$200",
+      "price": "$250",
       "featured": false
     },
     {
