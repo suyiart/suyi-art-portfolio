@@ -1170,6 +1170,19 @@
       "status": "Available",
       "price": "$250",
       "featured": false
+    },
+    {
+      "title": "The Peonies ",
+      "image": "/images/the-peonies.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "12x16\"",
+      "medium": "Oil on canvas",
+      "year": 2022,
+      "status": "Available",
+      "price": "$150",
+      "featured": false
     }
   ]
 }
