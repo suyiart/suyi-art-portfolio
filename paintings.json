@@ -1015,6 +1015,19 @@
       "status": "Available",
       "price": "$180",
       "featured": false
+    },
+    {
+      "title": "Tannery Park 2",
+      "image": "/images/tannery-park-2.jpg",
+      "categories": [
+        "Marina Series"
+      ],
+      "dimensions": "12x9\"",
+      "medium": "Oil on canvas",
+      "year": 2020,
+      "status": "Available",
+      "price": "$150",
+      "featured": false
     }
   ]
 }
