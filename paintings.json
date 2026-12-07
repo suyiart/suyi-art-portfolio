@@ -1169,6 +1169,19 @@
       "status": "Available",
       "price": "$150",
       "featured": false
+    },
+    {
+      "title": "Streetsville Park",
+      "image": "/images/jan-4-2024.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "9x12\"",
+      "medium": "Oil on canvas",
+      "year": 2022,
+      "status": "Available",
+      "price": "$100",
+      "featured": false
     }
   ]
 }
