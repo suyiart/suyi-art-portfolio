@@ -224,7 +224,7 @@
       "medium": "Oil on panel",
       "year": 2025,
       "status": "Available",
-      "price": "$350",
+      "price": "$180",
       "featured": false,
       "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
     },
@@ -252,7 +252,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$350",
+      "price": "$250",
       "featured": false
     },
     {
@@ -278,6 +278,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
+      "price": "$350",
       "featured": false
     },
     {
@@ -303,7 +304,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$250",
+      "price": "$200",
       "featured": false
     },
     {
@@ -316,7 +317,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$250",
+      "price": "$200",
       "featured": false
     },
     {
@@ -355,7 +356,7 @@
       "medium": "Oil on canvas",
       "year": 2024,
       "status": "Available",
-      "price": "$250",
+      "price": "$180",
       "featured": false
     },
     {
@@ -429,7 +430,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$250",
+      "price": "$200",
       "featured": false
     },
     {
@@ -457,7 +458,7 @@
       "medium": "Oil on canvas",
       "year": 2024,
       "status": "Available",
-      "price": "$350",
+      "price": "$250",
       "featured": false
     },
     {
@@ -470,7 +471,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$350",
+      "price": "$250",
       "featured": false
     },
     {
@@ -497,6 +498,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
+      "price": "$250",
       "featured": false
     },
     {
