@@ -1118,6 +1118,19 @@
       "status": "Available",
       "price": "$250",
       "featured": false
+    },
+    {
+      "title": "Riverwood Garden 25 ",
+      "image": "/images/riverwood-2025.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "12x16\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$150",
+      "featured": false
     }
   ]
 }
