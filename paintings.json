@@ -101,7 +101,7 @@
       ],
       "dimensions": "18 × 24\"",
       "medium": "Oil on canvas",
-      "year": 2026,
+      "year": 2025,
       "status": "Available",
       "price": "$600",
       "featured": false,
@@ -117,7 +117,7 @@
       "medium": "Oil on panel",
       "year": 2025,
       "status": "Available",
-      "price": "$450",
+      "price": "$400",
       "featured": false,
       "notes": "Painted en plein air at Centennial Park in Mississauga."
     },
@@ -182,7 +182,7 @@
       ],
       "dimensions": "16 × 20\"",
       "medium": "Oil on canvas",
-      "year": 2023,
+      "year": 2025,
       "status": "Available",
       "price": "$450",
       "featured": false,
@@ -222,9 +222,9 @@
       ],
       "dimensions": "16 × 12\"",
       "medium": "Oil on panel",
-      "year": 2020,
+      "year": 2025,
       "status": "Available",
-      "price": "$350",
+      "price": "$300",
       "featured": false,
       "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
     },
@@ -354,7 +354,7 @@
       ],
       "dimensions": "16x12\"",
       "medium": "Oil on canvas",
-      "year": 2023,
+      "year": 2024,
       "status": "Available",
       "price": "$250",
       "featured": false
@@ -379,7 +379,7 @@
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
-      "year": 2025,
+      "year": 2024,
       "status": "Sold",
       "featured": false
     },
@@ -415,7 +415,7 @@
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
-      "year": 2023,
+      "year": 2024,
       "status": "Available",
       "price": "300",
       "featured": false
@@ -475,7 +475,7 @@
       "featured": false
     },
     {
-      "title": "Holiday Season",
+      "title": "Holiday Season 23",
       "image": "/images/img-7291.jpg",
       "categories": [
         "Winter",
@@ -489,7 +489,7 @@
       "featured": false
     },
     {
-      "title": "Still Life - Spring",
+      "title": "Still Life - Spring 26",
       "image": "/images/still-life-in-spring-26.jpg",
       "categories": [
         "Still Life & Flowers"
@@ -668,7 +668,7 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$250",
+      "price": "$300",
       "featured": false
     },
     {
@@ -704,7 +704,7 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
-      "year": 2021,
+      "year": 2023,
       "status": "Available",
       "price": "$400",
       "featured": false
@@ -767,7 +767,7 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
-      "year": 2023,
+      "year": 2022,
       "status": "Sold",
       "featured": false
     },
@@ -868,7 +868,7 @@
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
-      "year": 2022,
+      "year": 2023,
       "status": "Available",
       "price": "$250",
       "featured": false
@@ -972,7 +972,7 @@
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
-      "year": 2022,
+      "year": 2023,
       "status": "Available",
       "price": "$450",
       "featured": false
@@ -985,7 +985,7 @@
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
-      "year": 2022,
+      "year": 2024,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -1013,7 +1013,7 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$180",
+      "price": "$250",
       "featured": false
     },
     {
@@ -1064,7 +1064,7 @@
       "medium": "Acrylic  on canvas",
       "year": 2020,
       "status": "Available",
-      "price": "$150",
+      "price": "$180",
       "featured": false
     },
     {
@@ -1075,9 +1075,9 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
-      "year": 2024,
+      "year": 2025,
       "status": "Available",
-      "price": "$400",
+      "price": "$450",
       "featured": false
     },
     {
@@ -1101,7 +1101,7 @@
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
-      "year": 2024,
+      "year": 2025,
       "status": "Available",
       "price": "$250",
       "featured": false
@@ -1114,7 +1114,7 @@
       ],
       "dimensions": "12x16\"",
       "medium": "Oil on canvas",
-      "year": 2023,
+      "year": 2025,
       "status": "Available",
       "price": "$250",
       "featured": false
@@ -1129,7 +1129,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$180",
+      "price": "$250",
       "featured": false
     },
     {
@@ -1142,7 +1142,7 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$300",
+      "price": "$350",
       "featured": false
     },
     {
@@ -1181,7 +1181,7 @@
       "medium": "Oil on canvas",
       "year": 2022,
       "status": "Available",
-      "price": "$150",
+      "price": "$250",
       "featured": false
     }
   ]
