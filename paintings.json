@@ -1156,6 +1156,19 @@
       "status": "Available",
       "price": "$150",
       "featured": false
+    },
+    {
+      "title": "Shop with a Yellow Door",
+      "image": "/images/img-7837.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Available",
+      "price": "$150",
+      "featured": false
     }
   ]
 }
