@@ -1207,6 +1207,19 @@
       "year": 2017,
       "status": "Private Collection",
       "featured": false
+    },
+    {
+      "title": "Sunlit Garden Riverwood",
+      "image": "/images/sunlit-garden-by-the-barn.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
     }
   ]
 }
