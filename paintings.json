@@ -659,6 +659,19 @@
       "featured": false
     },
     {
+      "title": "Corner House at Riverwood ",
+      "image": "/images/july-4-2025.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$350",
+      "featured": false
+    },
+    {
       "title": "End of March-2",
       "image": "/images/end-of-march-2025.jpg",
       "categories": [
@@ -1025,19 +1038,6 @@
       "year": 2025,
       "status": "Available",
       "price": "$450",
-      "featured": false
-    },
-    {
-      "title": "Corner House at Riverwood ",
-      "image": "/images/july-4-2025.jpg",
-      "categories": [
-        "Summer"
-      ],
-      "dimensions": "11x14\"",
-      "medium": "Oil on canvas",
-      "year": 2025,
-      "status": "Available",
-      "price": "$350",
       "featured": false
     },
     {
