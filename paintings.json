@@ -930,6 +930,7 @@
       ],
       "dimensions": "18x24”",
       "medium": "Oil on canvas",
+      "year": 2026,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -942,6 +943,7 @@
       ],
       "dimensions": "18x24\"",
       "medium": "Acrylic on canvas",
+      "year": 2026,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -954,6 +956,7 @@
       ],
       "dimensions": "24x20”",
       "medium": "Acrylic on canvas",
+      "year": 2026,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -979,6 +982,7 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
+      "year": 2026,
       "status": "Available",
       "price": "$350",
       "featured": false
