@@ -893,6 +893,7 @@
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
+      "year": 2026,
       "status": "Available",
       "price": "$250",
       "featured": false
@@ -918,6 +919,7 @@
       ],
       "dimensions": "18x24\"",
       "medium": "Oil on canvas",
+      "year": 2020,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -930,7 +932,7 @@
       ],
       "dimensions": "18x24”",
       "medium": "Oil on canvas",
-      "year": 2026,
+      "year": 2020,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -943,7 +945,7 @@
       ],
       "dimensions": "18x24\"",
       "medium": "Acrylic on canvas",
-      "year": 2026,
+      "year": 2021,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -956,7 +958,7 @@
       ],
       "dimensions": "24x20”",
       "medium": "Acrylic on canvas",
-      "year": 2026,
+      "year": 2020,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -982,7 +984,7 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
-      "year": 2026,
+      "year": 2022,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -1021,7 +1023,7 @@
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
-      "year": 2026,
+      "year": 2020,
       "status": "Sold",
       "featured": false
     },
@@ -1111,7 +1113,7 @@
       ],
       "dimensions": "12x16\"",
       "medium": "Acrylic on canvas",
-      "year": 2026,
+      "year": 2020,
       "status": "Available",
       "price": "$180",
       "featured": false
@@ -1189,7 +1191,7 @@
       ],
       "dimensions": "12x9\"",
       "medium": "Oil on canvas",
-      "year": 2026,
+      "year": 2020,
       "status": "Available",
       "price": "$100",
       "featured": false
