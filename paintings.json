@@ -633,6 +633,19 @@
       "featured": false
     },
     {
+      "title": "Streetsville Garden",
+      "image": "/images/white-house.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2023,
+      "status": "Available",
+      "price": "$450",
+      "featured": false
+    },
+    {
       "title": "Daffodils-1",
       "image": "/images/daffodils.jpg",
       "categories": [
@@ -961,19 +974,6 @@
       "year": 2021,
       "status": "Available",
       "price": "$350",
-      "featured": false
-    },
-    {
-      "title": "Streetsville Garden",
-      "image": "/images/white-house.jpg",
-      "categories": [
-        "Summer"
-      ],
-      "dimensions": "11x14\"",
-      "medium": "Oil on canvas",
-      "year": 2023,
-      "status": "Available",
-      "price": "$450",
       "featured": false
     },
     {
