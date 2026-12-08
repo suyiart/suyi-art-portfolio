@@ -1195,6 +1195,17 @@
       "status": "Available",
       "price": "$100",
       "featured": false
+    },
+    {
+      "title": "The Camp",
+      "image": "/images/the-camp.jpg",
+      "categories": [
+        "Summer"
+      ],
+      "medium": "Oil on canvas",
+      "year": 2018,
+      "status": "Private Collection",
+      "featured": false
     }
   ]
 }
