@@ -1220,6 +1220,18 @@
       "status": "Available",
       "price": "$350",
       "featured": false
+    },
+    {
+      "title": "Autumn Farm",
+      "image": "/images/img-4406.jpeg",
+      "categories": [
+        "Fall"
+      ],
+      "medium": "Acrylic on canvas",
+      "year": 2019,
+      "status": "Available",
+      "price": "$180",
+      "featured": false
     }
   ]
 }
