@@ -659,7 +659,7 @@
       "featured": false
     },
     {
-      "title": "Corner House at Riverwood ",
+      "title": "Corner at Riverwood ",
       "image": "/images/july-4-2025.jpg",
       "categories": [
         "Summer"
@@ -672,7 +672,7 @@
       "featured": false
     },
     {
-      "title": "End of March-2",
+      "title": "End of March 2",
       "image": "/images/end-of-march-2025.jpg",
       "categories": [
         "Spring"
@@ -765,7 +765,6 @@
       "categories": [
         "Fall"
       ],
-      "dimensions": "16x20\"",
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Sold",
