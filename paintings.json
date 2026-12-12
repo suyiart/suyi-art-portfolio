@@ -1232,6 +1232,18 @@
       "status": "Available",
       "price": "$250",
       "featured": false
+    },
+    {
+      "title": "Riverwood Summer 2018",
+      "image": "/images/img-4425.jpeg",
+      "categories": [
+        "Summer"
+      ],
+      "dimensions": "16x20",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Private Collection",
+      "featured": false
     }
   ]
 }
