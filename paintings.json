@@ -280,19 +280,6 @@
       "featured": false
     },
     {
-      "title": "By the Marina 26-1",
-      "image": "/images/by-the-marina-26-1.jpg",
-      "categories": [
-        "Marina Series"
-      ],
-      "dimensions": "16x20\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$500",
-      "featured": false
-    },
-    {
       "title": "By the Marina 26-3",
       "image": "/images/by-the-marina-26-3.jpg",
       "categories": [
@@ -302,7 +289,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$200",
+      "price": "$250",
       "featured": false
     },
     {
@@ -315,7 +302,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$200",
+      "price": "$250",
       "featured": false
     },
     {
