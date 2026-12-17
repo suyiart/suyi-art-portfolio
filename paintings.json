@@ -1020,7 +1020,6 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$350",
       "featured": false
     },
     {
@@ -1033,7 +1032,6 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$180",
       "featured": false
     },
     {
@@ -1046,7 +1044,6 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$350",
       "featured": false
     },
     {
@@ -1059,7 +1056,7 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$180",
+      "price": "$250",
       "featured": false
     },
     {
