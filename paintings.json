@@ -1069,7 +1069,6 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
-      "price": "$250",
       "featured": false
     },
     {
@@ -1082,7 +1081,6 @@
       "medium": "Acrylic on canvas",
       "year": 2020,
       "status": "Available",
-      "price": "$200",
       "featured": false
     },
     {
@@ -1095,7 +1093,6 @@
       "medium": "Oil on canvas",
       "year": 2023,
       "status": "Available",
-      "price": "$180",
       "featured": false
     },
     {
@@ -1108,7 +1105,6 @@
       "medium": "Oil on canvas",
       "year": 2024,
       "status": "Available",
-      "price": "$250",
       "featured": false
     },
     {
@@ -1121,7 +1117,6 @@
       "medium": "Oil on canvas",
       "year": 2022,
       "status": "Available",
-      "price": "$250",
       "featured": false
     },
     {
@@ -1134,7 +1129,7 @@
       "medium": "Oil on canvas",
       "year": 2024,
       "status": "Available",
-      "price": "$250",
+      "price": "$350",
       "featured": false
     },
     {
@@ -1147,7 +1142,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$180",
+      "price": "$250",
       "featured": false
     },
     {
@@ -1160,7 +1155,7 @@
       "medium": "Oil on canvas",
       "year": 2020,
       "status": "Available",
-      "price": "$150",
+      "price": "$250",
       "featured": false
     },
     {
