@@ -892,8 +892,9 @@
       ],
       "dimensions": "18x24\"",
       "medium": "Oil on canvas",
-      "year": 2021,
+      "year": 2019,
       "status": "Available",
+      "price": "$350",
       "featured": false
     },
     {
@@ -904,8 +905,9 @@
       ],
       "dimensions": "18x24”",
       "medium": "Oil on canvas",
-      "year": 2021,
+      "year": 2020,
       "status": "Available",
+      "price": "$350",
       "featured": false
     },
     {
@@ -916,8 +918,9 @@
       ],
       "dimensions": "18x24\"",
       "medium": "Acrylic on canvas",
-      "year": 2021,
+      "year": 2020,
       "status": "Available",
+      "price": "$350",
       "featured": false
     },
     {
@@ -930,6 +933,7 @@
       "medium": "Acrylic on canvas",
       "year": 2016,
       "status": "Available",
+      "price": "$350",
       "featured": false
     },
     {
@@ -1079,6 +1083,7 @@
       "medium": "Acrylic on canvas",
       "year": 2020,
       "status": "Available",
+      "price": "$250",
       "featured": false
     },
     {
