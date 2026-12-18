@@ -28,6 +28,20 @@
       "notes": "Painted from memory of Fisherman's Wharf in Victoria, British Columbia — exploring bright harbour colours dancing over deep water reflections."
     },
     {
+      "title": "Horseshoe Valley",
+      "image": "/images/horseshoe-valley.jpg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "18 × 24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": true,
+      "notes": "Inspired by a cross-country skiing trip in northern Ontario in January 2026. "
+    },
+    {
       "title": "Still Life - Flowers",
       "image": "/images/still-life-flowers.jpg",
       "categories": [
@@ -38,6 +52,32 @@
       "year": 2026,
       "status": "Available",
       "price": "$900",
+      "featured": true
+    },
+    {
+      "title": "Peak of Fall",
+      "image": "/images/peak-of-fall-2026.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "20x16\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$550",
+      "featured": true
+    },
+    {
+      "title": "Early Spring Willow",
+      "image": "/images/early-spring-willow.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "20x16\"  (50.8 cm x 40.6cm)",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
       "featured": true
     },
     {
@@ -60,46 +100,6 @@
         "Still Life & Flowers"
       ],
       "dimensions": "16x20\" (40.6 × 50.8 cm)",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$550",
-      "featured": true
-    },
-    {
-      "title": "Early Spring Willow",
-      "image": "/images/early-spring-willow.jpg",
-      "categories": [
-        "Spring"
-      ],
-      "dimensions": "20x16\"  (50.8 cm x 40.6cm)",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
-      "featured": true
-    },
-    {
-      "title": "Horseshoe Valley",
-      "image": "/images/horseshoe-valley.jpg",
-      "categories": [
-        "Winter"
-      ],
-      "dimensions": "18 × 24\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
-      "featured": true,
-      "notes": "Inspired by a cross-country skiing trip in northern Ontario in January 2026. "
-    },
-    {
-      "title": "Peak of Fall",
-      "image": "/images/peak-of-fall-2026.jpg",
-      "categories": [
-        "Fall"
-      ],
-      "dimensions": "20x16\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
