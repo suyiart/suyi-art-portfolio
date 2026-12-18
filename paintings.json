@@ -1149,19 +1149,6 @@
       "featured": false
     },
     {
-      "title": "Riverwood Garden",
-      "image": "/images/riverwood-garden.jpg",
-      "categories": [
-        "Summer"
-      ],
-      "dimensions": "12x9\"",
-      "medium": "Oil on canvas",
-      "year": 2020,
-      "status": "Available",
-      "price": "$250",
-      "featured": false
-    },
-    {
       "title": "The Camp",
       "image": "/images/the-camp.jpg",
       "categories": [
@@ -1183,7 +1170,7 @@
       "medium": "Oil on canvas",
       "year": 2025,
       "status": "Available",
-      "price": "$500",
+      "price": "$350",
       "featured": false
     },
     {
