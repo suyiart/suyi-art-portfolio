@@ -1,6 +1,19 @@
 {
   "paintings": [
     {
+      "title": "By the Marina",
+      "image": "/images/by-the-marina-2025.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16 × 20\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Private Collection",
+      "featured": true
+    },
+    {
       "title": "Floating Houses Victoria B.C.",
       "image": "/images/hawkins-suyi-floating-houses-oil.jpg",
       "categories": [
@@ -133,19 +146,6 @@
       "status": "Available",
       "price": "$600",
       "featured": false
-    },
-    {
-      "title": "By the Marina",
-      "image": "/images/by-the-marina-2025.jpg",
-      "categories": [
-        "Marina Series",
-        "Summer"
-      ],
-      "dimensions": "16 × 20\"",
-      "medium": "Oil on canvas",
-      "year": 2025,
-      "status": "Private Collection",
-      "featured": true
     },
     {
       "title": "Credit River Early Spring",
