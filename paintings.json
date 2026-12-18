@@ -55,6 +55,19 @@
       "featured": true
     },
     {
+      "title": "Sunflowers in September",
+      "image": "/images/sunflowers-in-september.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "20x16\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": false
+    },
+    {
       "title": "Peak of Fall",
       "image": "/images/peak-of-fall-2026.jpg",
       "categories": [
@@ -81,19 +94,6 @@
       "featured": true
     },
     {
-      "title": "Turning Season",
-      "image": "/images/the-turning-season.jpg",
-      "categories": [
-        "Fall"
-      ],
-      "dimensions": "18x24\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
-      "featured": false
-    },
-    {
       "title": "Wilted Flower Bouquet",
       "image": "/images/wilted-flower-bouquet.jpg",
       "categories": [
@@ -105,6 +105,33 @@
       "status": "Available",
       "price": "$550",
       "featured": true
+    },
+    {
+      "title": "Yellow Boat",
+      "image": "/images/yellow-boat.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$500",
+      "featured": false
+    },
+    {
+      "title": "Turning Season",
+      "image": "/images/the-turning-season.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "18x24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": false
     },
     {
       "title": "Credit River Fall",
@@ -135,19 +162,6 @@
       "notes": "Painted en plein air at Centennial Park in Mississauga."
     },
     {
-      "title": "Sunflowers in September",
-      "image": "/images/sunflowers-in-september.jpg",
-      "categories": [
-        "Sunflowers Series"
-      ],
-      "dimensions": "20x16\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
-      "featured": false
-    },
-    {
       "title": "Credit River Early Spring",
       "image": "/images/credit-rivers-early-spring.jpg",
       "categories": [
@@ -157,20 +171,6 @@
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Sold",
-      "featured": false
-    },
-    {
-      "title": "Yellow Boat",
-      "image": "/images/yellow-boat.jpg",
-      "categories": [
-        "Marina Series",
-        "Summer"
-      ],
-      "dimensions": "16x12\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$500",
       "featured": false
     },
     {
