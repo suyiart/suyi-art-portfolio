@@ -1,7 +1,7 @@
 {
   "paintings": [
     {
-      "title": "By the Marina",
+      "title": "By the Marina 25",
       "image": "/images/by-the-marina-2025.jpg",
       "categories": [
         "Marina Series",
@@ -42,7 +42,7 @@
       "notes": "Inspired by a cross-country skiing trip in northern Ontario in January 2026. "
     },
     {
-      "title": "Still Life - Flowers",
+      "title": "wilted Flowers 26-2",
       "image": "/images/still-life-flowers.jpg",
       "categories": [
         "Still Life & Flowers"
@@ -94,7 +94,7 @@
       "featured": true
     },
     {
-      "title": "Wilted Flower Bouquet",
+      "title": "Wilted Flowers 26-1",
       "image": "/images/wilted-flower-bouquet.jpg",
       "categories": [
         "Still Life & Flowers"
