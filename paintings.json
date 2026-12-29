@@ -1196,6 +1196,18 @@
       "year": 2022,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Holiday Season 4",
+      "image": "/images/img-1147.jpeg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "14x11”",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
