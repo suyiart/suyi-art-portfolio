@@ -1,19 +1,6 @@
 {
   "paintings": [
     {
-      "title": "By the Marina 25",
-      "image": "/images/by-the-marina-2025.jpg",
-      "categories": [
-        "Marina Series",
-        "Summer"
-      ],
-      "dimensions": "16 × 20\"",
-      "medium": "Oil on canvas",
-      "year": 2025,
-      "status": "Private Collection",
-      "featured": true
-    },
-    {
       "title": "Floating Houses Victoria B.C.",
       "image": "/images/hawkins-suyi-floating-houses-oil.jpg",
       "categories": [
@@ -26,6 +13,19 @@
       "price": "$600",
       "featured": true,
       "notes": "Painted from memory of Fisherman's Wharf in Victoria, British Columbia — exploring bright harbour colours dancing over deep water reflections."
+    },
+    {
+      "title": "By the Marina 25",
+      "image": "/images/by-the-marina-2025.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16 × 20\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Private Collection",
+      "featured": true
     },
     {
       "title": "Horseshoe Valley",
@@ -716,7 +716,7 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
-      "year": 2023,
+      "year": 2022,
       "status": "Sold",
       "featured": false
     },
@@ -740,7 +740,7 @@
       ],
       "dimensions": "12x16\"",
       "medium": "Oil on canvas",
-      "year": 2023,
+      "year": 2022,
       "status": "Sold",
       "featured": false
     },
@@ -866,7 +866,7 @@
       ],
       "dimensions": "11x14\"",
       "medium": "Oil on canvas",
-      "year": 2023,
+      "year": 2022,
       "status": "Available",
       "price": "$350",
       "featured": false
@@ -957,7 +957,7 @@
       ],
       "dimensions": "16x20\"",
       "medium": "Oil on canvas",
-      "year": 2022,
+      "year": 2021,
       "status": "Available",
       "featured": false
     },
@@ -1094,7 +1094,7 @@
       ],
       "dimensions": "16x12\"",
       "medium": "Oil on canvas",
-      "year": 2023,
+      "year": 2022,
       "status": "Available",
       "featured": false
     },
@@ -1181,7 +1181,7 @@
       ],
       "dimensions": "12x16”",
       "medium": "Acrylic on canvas",
-      "year": 2020,
+      "year": 2019,
       "status": "Available",
       "featured": false
     },
