@@ -15,6 +15,19 @@
       "notes": "Painted from memory of Fisherman's Wharf in Victoria, British Columbia — exploring bright harbour colours dancing over deep water reflections."
     },
     {
+      "title": "Turning Season",
+      "image": "/images/the-turning-season.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "18x24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": false
+    },
+    {
       "title": "By the Marina 25",
       "image": "/images/by-the-marina-2025.jpg",
       "categories": [
@@ -118,19 +131,6 @@
       "year": 2026,
       "status": "Available",
       "price": "$500",
-      "featured": false
-    },
-    {
-      "title": "Turning Season",
-      "image": "/images/the-turning-season.jpg",
-      "categories": [
-        "Fall"
-      ],
-      "dimensions": "18x24\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
       "featured": false
     },
     {
