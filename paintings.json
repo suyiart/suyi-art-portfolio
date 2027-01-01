@@ -94,6 +94,19 @@
       "featured": true
     },
     {
+      "title": "Credit River Fall 26",
+      "image": "/images/creadit-river-fall-26-3.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "16x20\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$500",
+      "featured": false
+    },
+    {
       "title": "Early Spring Willow",
       "image": "/images/early-spring-willow.jpg",
       "categories": [
@@ -118,6 +131,44 @@
       "status": "Available",
       "price": "$550",
       "featured": true
+    },
+    {
+      "title": "Holiday Season 4",
+      "image": "/images/img-1147.jpeg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "14x11”",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "title": "Early Spring 26-1",
+      "image": "/images/early-spring-26-1.jpg",
+      "categories": [
+        "Spring"
+      ],
+      "dimensions": "14x11\" (35.6 × 27.9 cm)",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$450",
+      "featured": false
+    },
+    {
+      "title": "Late Autumn Sunflowers",
+      "image": "/images/late-fall-sunflowers.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "12x12\" (30.5 × 30.5 cm)",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$450",
+      "featured": false
     },
     {
       "title": "Horseshoe Valley",
@@ -175,19 +226,6 @@
       "notes": "Plein air painting Fall 2025 at Riverwood Garden. "
     },
     {
-      "title": "Late Autumn Sunflowers",
-      "image": "/images/late-fall-sunflowers.jpg",
-      "categories": [
-        "Sunflowers Series"
-      ],
-      "dimensions": "12x12\" (30.5 × 30.5 cm)",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$450",
-      "featured": false
-    },
-    {
       "title": "Early Spring",
       "image": "/images/suyi-early-spring-2026.jpg",
       "categories": [
@@ -228,19 +266,6 @@
       "featured": false
     },
     {
-      "title": "Early Spring 26-1",
-      "image": "/images/early-spring-26-1.jpg",
-      "categories": [
-        "Spring"
-      ],
-      "dimensions": "14x11\" (35.6 × 27.9 cm)",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$450",
-      "featured": false
-    },
-    {
       "title": "Credit River Fall",
       "image": "/images/hawkins-suyi-creditriverfall2025-oil.jpg",
       "categories": [
@@ -261,18 +286,6 @@
         "Marina Series"
       ],
       "dimensions": "16x12\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "Holiday Season 4",
-      "image": "/images/img-1147.jpeg",
-      "categories": [
-        "Winter"
-      ],
-      "dimensions": "14x11”",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
@@ -315,19 +328,6 @@
       "year": 2026,
       "status": "Available",
       "price": "$350",
-      "featured": false
-    },
-    {
-      "title": "Credit River Fall 26",
-      "image": "/images/creadit-river-fall-26-3.jpg",
-      "categories": [
-        "Fall"
-      ],
-      "dimensions": "16x20\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$500",
       "featured": false
     },
     {
