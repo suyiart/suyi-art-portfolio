@@ -1,6 +1,19 @@
 {
   "paintings": [
     {
+      "title": "Turning Season",
+      "image": "/images/the-turning-season.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "18x24\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$600",
+      "featured": false
+    },
+    {
       "title": "Floating Houses Victoria B.C.",
       "image": "/images/hawkins-suyi-floating-houses-oil.jpg",
       "categories": [
@@ -13,19 +26,6 @@
       "price": "$600",
       "featured": true,
       "notes": "Painted from memory of Fisherman's Wharf in Victoria, British Columbia — exploring bright harbour colours dancing over deep water reflections."
-    },
-    {
-      "title": "Turning Season",
-      "image": "/images/the-turning-season.jpg",
-      "categories": [
-        "Fall"
-      ],
-      "dimensions": "18x24\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
-      "featured": false
     },
     {
       "title": "By the Marina 25",
@@ -41,18 +41,17 @@
       "featured": true
     },
     {
-      "title": "Horseshoe Valley",
-      "image": "/images/horseshoe-valley.jpg",
+      "title": "Sunflowers in September",
+      "image": "/images/sunflowers-in-september.jpg",
       "categories": [
-        "Winter"
+        "Sunflowers Series"
       ],
-      "dimensions": "18 × 24\"",
+      "dimensions": "20x16\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
       "price": "$600",
-      "featured": true,
-      "notes": "Inspired by a cross-country skiing trip in northern Ontario in January 2026. "
+      "featured": false
     },
     {
       "title": "Wilted Flowers 26-2",
@@ -68,17 +67,18 @@
       "featured": true
     },
     {
-      "title": "Sunflowers in September",
-      "image": "/images/sunflowers-in-september.jpg",
+      "title": "Horseshoe Valley",
+      "image": "/images/horseshoe-valley.jpg",
       "categories": [
-        "Sunflowers Series"
+        "Winter"
       ],
-      "dimensions": "20x16\"",
+      "dimensions": "18 × 24\"",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
       "price": "$600",
-      "featured": false
+      "featured": true,
+      "notes": "Inspired by a cross-country skiing trip in northern Ontario in January 2026. "
     },
     {
       "title": "Yellow Boat",
