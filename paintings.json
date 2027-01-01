@@ -211,6 +211,18 @@
       "featured": false
     },
     {
+      "title": "Rattray Marsh",
+      "image": "/images/rattray-marsh-3.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "11x14\"",
+      "medium": "Oil on canvas",
+      "year": 2024,
+      "status": "Sold",
+      "featured": false
+    },
+    {
       "title": "The Last of the Sunflowers",
       "image": "/images/the-last-of-the-sunflowers.jpg",
       "categories": [
@@ -362,18 +374,6 @@
         "Marina Series",
         "Summer"
       ],
-      "medium": "Oil on canvas",
-      "year": 2024,
-      "status": "Sold",
-      "featured": false
-    },
-    {
-      "title": "Rattray Marsh",
-      "image": "/images/rattray-marsh-3.jpg",
-      "categories": [
-        "Fall"
-      ],
-      "dimensions": "11x14\"",
       "medium": "Oil on canvas",
       "year": 2024,
       "status": "Sold",
