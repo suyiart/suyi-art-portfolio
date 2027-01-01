@@ -157,6 +157,18 @@
       "featured": false
     },
     {
+      "title": "Sunflowers 26-4",
+      "image": "/images/img-4508.jpeg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "18x24”",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
+    },
+    {
       "title": "Early Spring 26-1",
       "image": "/images/early-spring-26-1.jpg",
       "categories": [
@@ -1243,18 +1255,6 @@
       "dimensions": "16x20",
       "medium": "Oil on canvas",
       "year": 2022,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "Sunflowers 26-4",
-      "image": "/images/img-4508.jpeg",
-      "categories": [
-        "Sunflowers Series"
-      ],
-      "dimensions": "18x24”",
-      "medium": "Oil on canvas",
-      "year": 2026,
       "status": "Available",
       "featured": false
     }
