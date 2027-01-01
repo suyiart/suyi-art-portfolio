@@ -1220,6 +1220,19 @@
       "year": 2026,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Sunflowers 26-3",
+      "image": "/images/img-4507.jpeg",
+      "categories": [
+        "Sunflowers Series",
+        "Fall"
+      ],
+      "dimensions": "24x18”",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
