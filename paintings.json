@@ -107,6 +107,18 @@
       "featured": false
     },
     {
+      "title": "December Willow ",
+      "image": "/images/img-4506.jpeg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "24x18”",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
+    },
+    {
       "title": "Early Spring Willow",
       "image": "/images/early-spring-willow.jpg",
       "categories": [
@@ -1231,18 +1243,6 @@
       "dimensions": "16x20",
       "medium": "Oil on canvas",
       "year": 2022,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "December Willow ",
-      "image": "/images/img-4506.jpeg",
-      "categories": [
-        "Winter"
-      ],
-      "dimensions": "24x18”",
-      "medium": "Oil on canvas",
-      "year": 2026,
       "status": "Available",
       "featured": false
     },
