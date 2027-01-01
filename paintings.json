@@ -1245,6 +1245,18 @@
       "year": 2026,
       "status": "Available",
       "featured": false
+    },
+    {
+      "title": "Tree ",
+      "image": "/images/img-4509.jpeg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "30x24”",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
     }
   ]
 }
