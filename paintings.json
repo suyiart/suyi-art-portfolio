@@ -28,19 +28,6 @@
       "notes": "Painted from memory of Fisherman's Wharf in Victoria, British Columbia — exploring bright harbour colours dancing over deep water reflections."
     },
     {
-      "title": "By the Marina 25",
-      "image": "/images/by-the-marina-2025.jpg",
-      "categories": [
-        "Marina Series",
-        "Summer"
-      ],
-      "dimensions": "16 × 20\"",
-      "medium": "Oil on canvas",
-      "year": 2025,
-      "status": "Private Collection",
-      "featured": true
-    },
-    {
       "title": "Sunflowers in September",
       "image": "/images/sunflowers-in-september.jpg",
       "categories": [
@@ -54,6 +41,19 @@
       "featured": false
     },
     {
+      "title": "By the Marina 25",
+      "image": "/images/by-the-marina-2025.jpg",
+      "categories": [
+        "Marina Series",
+        "Summer"
+      ],
+      "dimensions": "16 × 20\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Private Collection",
+      "featured": true
+    },
+    {
       "title": "Wilted Flowers 26-2",
       "image": "/images/still-life-flowers.jpg",
       "categories": [
@@ -65,20 +65,6 @@
       "status": "Available",
       "price": "$900",
       "featured": true
-    },
-    {
-      "title": "Horseshoe Valley",
-      "image": "/images/horseshoe-valley.jpg",
-      "categories": [
-        "Winter"
-      ],
-      "dimensions": "18 × 24\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$600",
-      "featured": true,
-      "notes": "Inspired by a cross-country skiing trip in northern Ontario in January 2026. "
     },
     {
       "title": "Yellow Boat",
@@ -134,18 +120,18 @@
       "featured": true
     },
     {
-      "title": "Credit River Fall",
-      "image": "/images/hawkins-suyi-creditriverfall2025-oil.jpg",
+      "title": "Horseshoe Valley",
+      "image": "/images/horseshoe-valley.jpg",
       "categories": [
-        "Fall"
+        "Winter"
       ],
       "dimensions": "18 × 24\"",
       "medium": "Oil on canvas",
-      "year": 2025,
+      "year": 2026,
       "status": "Available",
       "price": "$600",
-      "featured": false,
-      "notes": "Rich autumn colour and impasto brushwork painted along the banks of the Credit River."
+      "featured": true,
+      "notes": "Inspired by a cross-country skiing trip in northern Ontario in January 2026. "
     },
     {
       "title": "Cherry Blossoms at Centennial Park",
@@ -215,19 +201,6 @@
       "featured": false
     },
     {
-      "title": "Wilted Flowers 25",
-      "image": "/images/birthbouquet-2025.jpg",
-      "categories": [
-        "Still Life & Flowers"
-      ],
-      "dimensions": "16 × 12\"",
-      "medium": "Oil on panel",
-      "year": 2025,
-      "status": "Available",
-      "featured": false,
-      "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
-    },
-    {
       "title": "Credit River After the Snowstorm ",
       "image": "/images/hawkins-suyi-credit-river-winter-oil.jpg",
       "categories": [
@@ -268,12 +241,38 @@
       "featured": false
     },
     {
+      "title": "Credit River Fall",
+      "image": "/images/hawkins-suyi-creditriverfall2025-oil.jpg",
+      "categories": [
+        "Fall"
+      ],
+      "dimensions": "18 × 24\"",
+      "medium": "Oil on canvas",
+      "year": 2025,
+      "status": "Available",
+      "price": "$600",
+      "featured": false,
+      "notes": "Rich autumn colour and impasto brushwork painted along the banks of the Credit River."
+    },
+    {
       "title": "Red Boat",
       "image": "/images/red-boat.jpg",
       "categories": [
         "Marina Series"
       ],
       "dimensions": "16x12\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "title": "Holiday Season 4",
+      "image": "/images/img-1147.jpeg",
+      "categories": [
+        "Winter"
+      ],
+      "dimensions": "14x11”",
       "medium": "Oil on canvas",
       "year": 2026,
       "status": "Available",
@@ -344,6 +343,19 @@
       "featured": false
     },
     {
+      "title": "Sunflowers 26-1",
+      "image": "/images/sunflwoers-26-1.jpg",
+      "categories": [
+        "Sunflowers Series"
+      ],
+      "dimensions": "12x9\"",
+      "medium": "Oil on canvas",
+      "year": 2026,
+      "status": "Available",
+      "price": "$250",
+      "featured": false
+    },
+    {
       "title": "Port Credit",
       "image": "/images/port-credit.jpg",
       "categories": [
@@ -377,6 +389,19 @@
       "year": 2023,
       "status": "Sold",
       "featured": false
+    },
+    {
+      "title": "Wilted Flowers 25",
+      "image": "/images/birthbouquet-2025.jpg",
+      "categories": [
+        "Still Life & Flowers"
+      ],
+      "dimensions": "16 × 12\"",
+      "medium": "Oil on panel",
+      "year": 2025,
+      "status": "Available",
+      "featured": false,
+      "notes": "Direct-painted tabletop study balancing warm ceramic glazes, florals, and textured brushwork."
     },
     {
       "title": "Backcountry Muskoka",
@@ -491,19 +516,6 @@
       "medium": "Oil on canvas",
       "year": 2024,
       "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "Sunflowers 26-1",
-      "image": "/images/sunflwoers-26-1.jpg",
-      "categories": [
-        "Sunflowers Series"
-      ],
-      "dimensions": "12x9\"",
-      "medium": "Oil on canvas",
-      "year": 2026,
-      "status": "Available",
-      "price": "$250",
       "featured": false
     },
     {
@@ -1194,18 +1206,6 @@
       "dimensions": "16x20",
       "medium": "Oil on canvas",
       "year": 2022,
-      "status": "Available",
-      "featured": false
-    },
-    {
-      "title": "Holiday Season 4",
-      "image": "/images/img-1147.jpeg",
-      "categories": [
-        "Winter"
-      ],
-      "dimensions": "14x11”",
-      "medium": "Oil on canvas",
-      "year": 2026,
       "status": "Available",
       "featured": false
     }
